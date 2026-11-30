@@ -205,7 +205,7 @@ export default function AboutUsPage() {
         <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/35 via-white/15 to-white/40 pointer-events-none" />
 
         <Container className="relative z-10 w-full">
-          <div className="w-full md:max-w-[62%] lg:max-w-[58%] xl:max-w-[54%] space-y-2.5 sm:space-y-3">
+          <div className="w-full md:max-w-[72%] lg:max-w-[68%] xl:max-w-[65%] space-y-2.5 sm:space-y-3">
             {/* 1. Badge matching Home & Contact Us */}
             <div className="hero-animate-badge">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-white/95 text-[#0d766e] text-[10.5px] sm:text-xs font-extrabold uppercase tracking-wider border border-[#0d766e]/30 shadow-xs backdrop-blur-sm">
@@ -223,11 +223,13 @@ export default function AboutUsPage() {
               </span>
             </h1>
 
-            {/* 3. Subtitle / Tagline */}
-            <div className="hero-animate-subtitle">
-              <p className="text-xs sm:text-sm font-extrabold text-teal-950 tracking-wide flex items-center gap-1.5 drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
+            {/* 3. Subtitle / Tagline - Forced to exact 1 line */}
+            <div className="hero-animate-subtitle overflow-x-auto no-scrollbar py-0.5">
+              <p className="text-[10px] xs:text-[11px] sm:text-[12px] md:text-[13px] lg:text-[13.5px] font-extrabold text-teal-950 tracking-tight sm:tracking-normal flex items-center gap-1.5 drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)] whitespace-nowrap">
                 <span className="inline-block w-2 h-2 rounded-full bg-[#0d766e] shrink-0" />
-                <span>Tally Prime Solutions • Finance &amp; Audit • Legal • HR Consulting • Media • Corporate Advisory</span>
+                <span className="whitespace-nowrap">
+                  Tally Prime Solutions • Finance &amp; Audit • Legal • HR Consulting • Media • Corporate Advisory
+                </span>
               </p>
             </div>
 
