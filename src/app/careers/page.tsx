@@ -91,8 +91,8 @@ export default function CareersPage() {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[320px] bg-gradient-to-b from-teal-500/10 via-[#0d766e]/5 to-transparent blur-3xl pointer-events-none" />
         <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(#0d766e_1px,transparent_1px)] [background-size:22px_22px] pointer-events-none" />
 
-        <Container className="relative z-10">
-          <div className="max-w-5xl mx-auto space-y-10 sm:space-y-12">
+        <Container className="relative z-10 w-full">
+          <div className="w-full space-y-10 sm:space-y-12">
             
             {/* 1. CURRENT OPENINGS Card */}
             <div className="bg-white/95 backdrop-blur-sm border border-slate-200/90 rounded-2xl p-6 sm:p-9 shadow-sm hover:shadow-md transition-all">
@@ -166,7 +166,7 @@ export default function CareersPage() {
                   </h2>
                 </div>
 
-                <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl">
+                <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
                   Interested candidates can submit resumes directly to{" "}
                   <a
                     href={`mailto:${COMPANY_INFO.careersEmail}`}
