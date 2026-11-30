@@ -307,17 +307,17 @@ export default function LawFirmPage() {
       <section className="relative w-full overflow-hidden min-h-[350px] sm:min-h-[400px] md:min-h-[460px] flex items-center bg-[#f0f9fa] border-b border-slate-200 py-6 sm:py-10">
         {/* Full 16:9 Law Firm Background Image */}
         <div
-          className="absolute inset-0 bg-cover bg-[position:75%_center] md:bg-right bg-no-repeat"
+          className="absolute inset-0 bg-cover bg-center md:bg-right bg-no-repeat"
           style={{
             backgroundImage: "url('/law-firm-hero.jpg')",
           }}
         />
 
         {/* Desktop smooth luminous wash on the left */}
-        <div className="hidden md:block absolute inset-y-0 left-0 w-full lg:w-[62%] bg-gradient-to-r from-white/80 via-white/50 to-transparent pointer-events-none" />
+        <div className="hidden md:block absolute inset-y-0 left-0 w-full lg:w-[65%] bg-gradient-to-r from-white/90 via-white/60 to-transparent pointer-events-none" />
 
         {/* Mobile luminous ambient wash */}
-        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/70 via-white/45 to-white/55 pointer-events-none" />
+        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/80 via-white/55 to-white/65 pointer-events-none" />
 
         <Container className="relative z-10 w-full">
           <div className="w-full md:max-w-[65%] lg:max-w-[60%] xl:max-w-[56%] space-y-2.5 sm:space-y-3">
@@ -343,30 +343,30 @@ export default function LawFirmPage() {
             {/* Badge */}
             <div className="hero-animate-badge">
               <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-white/95 text-[#0d766e] text-[10.5px] sm:text-xs font-extrabold uppercase tracking-wider border border-[#0d766e]/30 shadow-xs backdrop-blur-sm">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e] shrink-0" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
                 <span>Vinoda Prabhakar Law Firm • Legal, Financial &amp; Corporate Solutions</span>
               </div>
             </div>
 
             {/* Headline */}
             <h1 className="hero-animate-title font-heading text-2xl xs:text-3xl sm:text-4xl md:text-[38px] lg:text-[44px] font-black tracking-tight uppercase leading-[1.12]">
-              <span className="text-navy-950 block">VINODA PRABHAKAR</span>
-              <span className="text-[#0d766e] block mt-0.5">
+              <span className="text-navy-950 block drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">VINODA PRABHAKAR</span>
+              <span className="text-[#0d766e] block mt-0.5 drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
                 LAW FIRM
               </span>
             </h1>
 
             {/* Subtitle / Tagline */}
             <div className="hero-animate-subtitle">
-              <p className="text-xs sm:text-sm font-bold text-teal-950 tracking-wide flex items-center gap-1.5">
+              <p className="text-xs sm:text-sm font-extrabold text-teal-950 tracking-wide flex items-center gap-1.5 drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
                 <span className="inline-block w-2 h-2 rounded-full bg-[#0d766e] shrink-0" />
                 <span>Comprehensive Legal, Financial &amp; Business Solutions Under One Roof</span>
               </p>
             </div>
 
             {/* Overview Description */}
-            <p className="hero-animate-desc text-slate-800 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-medium">
-              At <strong className="text-navy-950 font-bold">VINODA PRABHAKAR LAW FIRM</strong>, we offer an integrated range of professional services designed to meet the legal, financial and business requirements of individuals, entrepreneurs, startups and corporate organisations.
+            <p className="hero-animate-desc text-slate-900 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-semibold drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
+              At <strong className="text-navy-950 font-black">VINODA PRABHAKAR LAW FIRM</strong>, we offer an integrated range of professional services designed to meet the legal, financial and business requirements of individuals, entrepreneurs, startups and corporate organisations.
             </p>
 
             {/* Action Buttons */}
