@@ -603,11 +603,6 @@ export default function AboutUsPage() {
                   At <strong>VINODA PRABHAKAR INFO SOLUTIONS PRIVATE LIMITED</strong>, we believe that professional services should go beyond advice. They should create value, solve challenges, simplify compliance and support sustainable growth. We believe every project is an opportunity to create value, build trust and deliver meaningful results.
                 </p>
 
-                <div className="p-4 rounded-xl bg-white/[0.05] border border-white/10 text-emerald-300 text-xs sm:text-sm font-bold flex items-center gap-2">
-                  <ShieldCheck className="w-5 h-5 text-[#2DD4BF] shrink-0" />
-                  <span>Your Trusted Partner in Legal, Financial, Taxation, Media, HR and Corporate Solutions.</span>
-                </div>
-
                 <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
                   <Link
                     href="/contact-us"
