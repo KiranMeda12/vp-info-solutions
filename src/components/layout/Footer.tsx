@@ -15,8 +15,6 @@ import { COMPANY_INFO, CORE_VERTICALS, FOOTER_QUICK_LINKS } from "@/lib/constant
 import { Container } from "@/components/common/Container";
 
 export function Footer() {
-  const currentYear = new Date().getFullYear();
-
   return (
     <footer className="bg-gradient-to-b from-[#0a2e4e] via-[#08243e] to-[#051727] text-slate-300 pt-7 sm:pt-9 pb-5 border-t border-blue-900/60 shadow-2xl">
       <Container>
@@ -198,9 +196,9 @@ export function Footer() {
         <div className="w-full h-[1.5px] my-3 sm:my-4 bg-gradient-to-r from-transparent via-[#EAB308]/70 via-[#2DD4BF]/70 to-transparent" />
 
         {/* Bottom Bar */}
-        <div className="pt-2 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3">
-          <p>
-            © {currentYear} {COMPANY_INFO.name}. All rights reserved.
+        <div className="pt-2 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3 text-center sm:text-left">
+          <p className="text-slate-300">
+            Designed &amp; Developed by <span className="text-[#2DD4BF] font-semibold">Kiran M.</span> © 2026 VP Info Solutions Pvt. Ltd.
           </p>
           <div className="flex items-center space-x-5">
             <Link href="/privacy-policy" className="hover:text-[#2DD4BF] transition">
