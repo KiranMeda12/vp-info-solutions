@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Calculator,
   CheckCircle2,
@@ -18,6 +19,7 @@ import {
   Scale,
   Landmark,
   FileText,
+  Sparkles,
 } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { COMPANY_INFO, getWhatsAppUrl } from "@/lib/constants";
@@ -216,24 +218,34 @@ const LITIGATION_APPROACH = [
 export default function AuditAccountingPage() {
   return (
     <div className="w-full">
-      {/* Signature Corporate Hero Banner */}
-      <section className="relative w-full overflow-hidden min-h-[350px] sm:min-h-[400px] md:min-h-[460px] flex items-center bg-[#f0f9fa] border-b border-slate-200 py-6 sm:py-10">
-        {/* Background Visual */}
-        <div
-          className="absolute inset-0 bg-cover bg-[position:70%_center] md:bg-right bg-no-repeat"
-          style={{
-            backgroundImage: "url('/services-bg.png')",
-          }}
-        />
+      {/* Signature Corporate Hero Banner with Dedicated Boardroom Photo */}
+      <section className="relative w-full overflow-hidden bg-[#f4f9f9] border-b border-slate-200 md:min-h-[450px] lg:min-h-[490px] xl:min-h-[510px] flex flex-col md:flex-row md:items-center pb-7 md:py-10">
+        {/* Mobile Full-Fit Uncropped Photo Banner (preserves boardroom, plaque & GST/Income Tax books) */}
+        <div className="md:hidden relative w-full aspect-[3/2] overflow-hidden shrink-0">
+          <img
+            src="/audit-hero.jpg"
+            alt="Vinoda Prabhakar Info Solutions - Audit, Accounting & Taxation Boardroom"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#f4f9f9] via-[#f4f9f9]/60 to-transparent pointer-events-none" />
+        </div>
 
-        {/* Desktop smooth luminous wash on the left */}
-        <div className="hidden md:block absolute inset-y-0 left-0 w-full lg:w-[64%] bg-gradient-to-r from-white/90 via-white/65 to-transparent pointer-events-none" />
+        {/* Desktop Full-Height Uncropped Boardroom Photo Pinned Right (exact 3:2 ratio) */}
+        <div className="hidden md:block absolute inset-y-0 right-0 h-full aspect-[3/2] pointer-events-none select-none">
+          <img
+            src="/audit-hero.jpg"
+            alt="Vinoda Prabhakar Info Solutions - Audit, Accounting & Taxation Boardroom"
+            className="w-full h-full object-cover object-center"
+          />
+          {/* Feather the left edge of the photo seamlessly into the hero canvas */}
+          <div className="absolute inset-y-0 left-0 w-36 lg:w-48 bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/75 to-transparent" />
+        </div>
 
-        {/* Mobile luminous ambient wash */}
-        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/80 via-white/55 to-white/65 pointer-events-none" />
+        {/* Desktop contrast wash behind the text column */}
+        <div className="hidden md:block absolute inset-y-0 left-0 w-[60%] lg:w-[54%] xl:w-[50%] bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/95 to-transparent pointer-events-none" />
 
-        <Container className="relative z-10 w-full">
-          <div className="w-full md:max-w-[65%] lg:max-w-[60%] xl:max-w-[56%] space-y-2.5 sm:space-y-3">
+        <Container className="relative z-10 w-full pt-3 md:pt-0">
+          <div className="w-full md:max-w-[50%] lg:max-w-[48%] xl:max-w-[47%] space-y-2.5 sm:space-y-3">
             {/* Breadcrumb Navigation */}
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center space-x-2 text-xs font-semibold text-slate-700">
@@ -378,6 +390,89 @@ export default function AuditAccountingPage() {
                 </div>
               </div>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* DEDICATED ADVISORY SHOWCASE WITH 2ND PHOTO */}
+      <section className="relative py-12 sm:py-16 bg-gradient-to-b from-[#f8fafc] via-[#f0f9f8]/60 to-[#f8fafc] border-b border-slate-200 overflow-hidden">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[320px] bg-gradient-to-b from-teal-500/10 via-[#0d766e]/5 to-transparent blur-3xl pointer-events-none" />
+        <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(#0d766e_1px,transparent_1px)] [background-size:22px_22px] pointer-events-none" />
+
+        <Container className="relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            {/* Left Advisory Highlights (7 columns) */}
+            <div className="lg:col-span-7 space-y-5">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/90 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
+                <Calculator className="w-4 h-4 text-[#0d766e]" />
+                <span>Dedicated Financial &amp; Tax Advisory</span>
+              </div>
+
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading tracking-tight leading-tight">
+                Personalised Review &amp; <br className="hidden sm:inline" />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0d766e] via-[#0a3258] to-[#124b80]">
+                  Strategic Financial Clarity
+                </span>
+              </h2>
+
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-normal">
+                We work closely with business owners, directors, and finance teams to review statements, reconcile ledgers, plan tax obligations proactively, and ensure timely statutory filings without operational friction.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/95 backdrop-blur-sm border border-slate-200/90 shadow-xs hover:border-[#0d766e] transition-all">
+                  <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0" />
+                  <span className="text-xs sm:text-sm font-bold text-navy-950">One-on-One Financial Review</span>
+                </div>
+                <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/95 backdrop-blur-sm border border-slate-200/90 shadow-xs hover:border-[#0d766e] transition-all">
+                  <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0" />
+                  <span className="text-xs sm:text-sm font-bold text-navy-950">Proactive GST &amp; IT Planning</span>
+                </div>
+                <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/95 backdrop-blur-sm border border-slate-200/90 shadow-xs hover:border-[#0d766e] transition-all">
+                  <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0" />
+                  <span className="text-xs sm:text-sm font-bold text-navy-950">Monthly MIS &amp; Reconciliation</span>
+                </div>
+                <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/95 backdrop-blur-sm border border-slate-200/90 shadow-xs hover:border-[#0d766e] transition-all">
+                  <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0" />
+                  <span className="text-xs sm:text-sm font-bold text-navy-950">Strict Data Confidentiality</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Photo Column (5 columns) - exact 4:3 aspect matching 900x675 */}
+            <div className="lg:col-span-5">
+              <div className="relative group">
+                <div className="absolute -inset-2 bg-gradient-to-tr from-[#0a3258]/25 via-[#0d766e]/20 to-[#EAB308]/30 rounded-3xl blur-xl opacity-75 group-hover:opacity-100 transition duration-500" />
+                <div className="relative rounded-2xl overflow-hidden border-2 border-slate-200 bg-white shadow-2xl transition-all duration-300 group-hover:border-[#EAB308]">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-slate-900">
+                    <Image
+                      src="/audit-advisory.jpg"
+                      alt="VP Info Solutions Audit, Taxation and Financial Advisory Consultation"
+                      fill
+                      className="object-cover object-center group-hover:scale-102 transition-transform duration-500"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 45vw, 500px"
+                    />
+                    <div className="absolute top-3 left-3 flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0a3258]/95 backdrop-blur-md border border-[#EAB308] text-[#FDE047] text-xs font-black shadow-lg">
+                      <Sparkles className="w-3.5 h-3.5 text-[#EAB308]" />
+                      <span>Tax &amp; Audit Advisory</span>
+                    </div>
+                  </div>
+                  <div className="p-4 bg-gradient-to-r from-[#0a3258] via-[#0d3b66] to-[#0a3258] text-white flex items-center justify-between border-t border-blue-900/60">
+                    <div>
+                      <p className="font-heading font-black text-xs sm:text-sm tracking-tight text-white uppercase">
+                        Audit &amp; Tax Consultation Desk
+                      </p>
+                      <p className="text-[11px] text-[#5EEAD4] font-medium">
+                        Statutory Compliance • MIS • Strategic Planning
+                      </p>
+                    </div>
+                    <div className="hidden sm:flex items-center gap-1 px-2.5 py-1 rounded-md bg-[#EAB308] text-[#0a2745] font-black text-[11px] font-heading shrink-0 shadow-xs">
+                      <span>28+ YRS</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </Container>
       </section>
