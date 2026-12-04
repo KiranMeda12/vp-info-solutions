@@ -15,13 +15,13 @@ import { COMPANY_INFO, getWhatsAppUrl } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "HR & Staffing Services",
   description:
-    "End-to-end recruitment, staffing, international payroll, statutory labour compliance, and overseas projects by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
+    "End-to-end recruitment, staffing, payroll processing, statutory labour compliance, and workforce management by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
   keywords: [
     "HR and Staffing Services Bengaluru",
     "Talent Acquisition and Executive Staffing",
     "Manpower Consultancy Bengaluru",
     "Statutory Labour Compliance PF ESIC PT",
-    "International Payroll and Overseas Staffing",
+    "Payroll Processing and Staffing Solutions",
   ],
   alternates: { canonical: "/services/hr-services" },
 };
@@ -31,7 +31,7 @@ const CORE_DELIVERABLES = [
   "Payroll processing & complex salary structuring",
   "Employee onboarding, documentation & HR policies",
   "Statutory labour compliance (PF, ESIC, PT)",
-  "International Payroll & Global Talent Management",
+  "Corporate Payroll & Talent Management",
 ];
 
 export default function HRServicesPage() {
@@ -98,7 +98,7 @@ export default function HRServicesPage() {
                 HR &amp; STAFFING
               </span>
               <span className="text-[#0d766e] block mt-0.5 drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
-                SERVICES &amp; GLOBAL PAYROLL
+                SERVICES &amp; SOLUTIONS
               </span>
             </h1>
 
@@ -106,13 +106,13 @@ export default function HRServicesPage() {
             <div className="hero-animate-subtitle">
               <p className="text-xs sm:text-sm font-extrabold text-teal-950 tracking-wide flex items-center gap-1.5 drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
                 <span className="inline-block w-2 h-2 rounded-full bg-[#0d766e] shrink-0" />
-                <span>Talent Acquisition • Statutory Compliance • Global Workforce Solutions</span>
+                <span>Talent Acquisition • Statutory Compliance • Workforce Solutions</span>
               </p>
             </div>
 
             {/* Overview Description */}
             <p className="hero-animate-desc text-slate-900 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-semibold drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
-              End-to-end recruitment, executive staffing, international payroll, statutory labour compliance (PF, ESIC, PT), and overseas workforce management.
+              End-to-end recruitment, executive staffing, payroll processing, statutory labour compliance (PF, ESIC, PT), and corporate workforce management.
             </p>
 
             {/* Action Buttons: Two separate buttons side-by-side on a single line in mobile view */}
@@ -183,7 +183,7 @@ export default function HRServicesPage() {
                   Looking for Staffing or Payroll Management?
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-300 mt-1">
-                  Connect with our HR &amp; Staffing division for recruitment, compliance, and overseas projects.
+                  Connect with our HR &amp; Staffing division for recruitment, payroll, and statutory compliance.
                 </p>
               </div>
               <div className="flex items-center gap-3 shrink-0">

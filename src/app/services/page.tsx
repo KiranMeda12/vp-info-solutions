@@ -87,7 +87,7 @@ export default function ServicesPage() {
 
             {/* 4. Corporate Overview Copy: Exact Home and Contact Us Font Colors */}
             <p className="hero-animate-desc text-slate-950 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-bold drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
-              Detailed scope of deliverables across <strong className="text-navy-950 font-black">Tally Prime software execution</strong>, <strong className="text-[#0d766e] font-black">statutory audits &amp; tax compliance</strong>, <strong className="text-navy-950 font-black">High Court legal counsel</strong>, <strong className="text-[#0d766e] font-black">international HR &amp; payroll</strong>, and <strong className="text-[#0d766e] font-black">commercial media production</strong>.
+              Detailed scope of deliverables across <strong className="text-navy-950 font-black">Tally Prime software execution</strong>, <strong className="text-[#0d766e] font-black">statutory audits &amp; tax compliance</strong>, <strong className="text-navy-950 font-black">High Court legal counsel</strong>, <strong className="text-[#0d766e] font-black">HR &amp; staffing solutions</strong>, and <strong className="text-[#0d766e] font-black">commercial media production</strong>.
             </p>
 
             {/* 5. Direct Action Buttons */}

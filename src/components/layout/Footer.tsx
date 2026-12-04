@@ -37,7 +37,7 @@ export function Footer() {
             </Link>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed pr-3">
-              Founded by <strong>{COMPANY_INFO.founders}</strong>, we deliver an integrated multi-disciplinary corporate platform across compliance, Tally software execution, financial audits, High Court legal representation, international HR & payroll, and media production.
+              Founded by <strong>{COMPANY_INFO.founders}</strong>, we deliver an integrated multi-disciplinary corporate platform across compliance, Tally software execution, financial audits, High Court legal representation, HR &amp; staffing services, and media production.
             </p>
 
             <div className="pt-0.5 flex items-center gap-2 text-xs text-[#2DD4BF] font-semibold">

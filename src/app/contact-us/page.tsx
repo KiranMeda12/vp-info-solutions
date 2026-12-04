@@ -156,7 +156,7 @@ function ContactFormInner() {
 
             {/* 4. Corporate Overview Copy: Exact Home Page Font Colors, 100% transparent, no background box */}
             <p className="hero-animate-desc text-slate-950 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-bold drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
-              <strong className="text-navy-950 font-black">Vinoda Prabhakar Info Solutions Pvt. Ltd.</strong> connects your enterprise directly with senior departmental executives across our 5 specialized core verticals: <strong className="text-[#0d766e] font-black">Tally Prime software execution</strong>, <strong className="text-[#0d766e] font-black">statutory audits &amp; tax compliance</strong>, <strong className="text-[#0d766e] font-black">High Court legal counsel</strong>, <strong className="text-[#0d766e] font-black">international HR &amp; payroll staffing</strong>, and <strong className="text-[#0d766e] font-black">commercial media production</strong>.
+              <strong className="text-navy-950 font-black">Vinoda Prabhakar Info Solutions Pvt. Ltd.</strong> connects your enterprise directly with senior departmental executives across our 5 specialized core verticals: <strong className="text-[#0d766e] font-black">Tally Prime software execution</strong>, <strong className="text-[#0d766e] font-black">statutory audits &amp; tax compliance</strong>, <strong className="text-[#0d766e] font-black">High Court legal counsel</strong>, <strong className="text-[#0d766e] font-black">HR &amp; staffing solutions</strong>, and <strong className="text-[#0d766e] font-black">commercial media production</strong>.
             </p>
 
             {/* 5. Direct Action Buttons */}

@@ -388,7 +388,7 @@ export default function LawFirmPage() {
 
             {/* Overview Description */}
             <p className="hero-animate-desc text-slate-900 text-xs sm:text-[13.5px] md:text-[14.5px] leading-relaxed font-semibold drop-shadow-[0_1px_1px_rgba(255,255,255,0.95)]">
-              At <strong className="text-navy-950 font-black">VINODA PRABHAKAR LAW FIRM</strong>, we offer an integrated range of professional services designed to meet the legal, financial and business requirements of individuals, entrepreneurs, startups and corporate organisations.
+              With <strong className="text-[#0d766e] font-black">11+ years of experience</strong>, <strong className="text-navy-950 font-black">VINODA PRABHAKAR LAW FIRM</strong> offers an integrated range of professional services designed to meet the legal, financial and business requirements of individuals, entrepreneurs, startups and corporate organisations.
             </p>
 
             {/* Action Buttons: Two separate buttons side-by-side on a single line in mobile view */}

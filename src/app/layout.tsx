@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     "HR and Staffing Services Bengaluru",
     "Recruitment and Manpower Consultancy",
     "Payroll Accounting and PF ESIC PT Compliance",
-    "Overseas Accounts and Payroll Staffing",
+    "Accounts and Payroll Staffing Bengaluru",
     "Commercial Ad Production and Podcast Studio Bengaluru",
     "Corporate Consulting Firm Bengaluru 560043",
     "NRI Layout Horamavu Bengaluru",
