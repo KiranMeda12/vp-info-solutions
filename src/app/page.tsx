@@ -332,7 +332,7 @@ export default function HomePage() {
                   Ready to Coordinate with Our Departmental Teams?
                 </h3>
                 <p className="text-slate-300 text-xs sm:text-[13px] leading-relaxed">
-                  Get immediate advisory and quotation across Tally software, legal counsel, audits, HR & Payroll Services, or media projects.
+                  Get immediate advisory and quotation across Tally software, legal counsel, audits, HR & Staffing Services, or media projects.
                 </p>
               </div>
 

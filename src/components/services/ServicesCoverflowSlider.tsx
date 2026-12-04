@@ -120,8 +120,8 @@ export const SLIDER_SERVICES: ServiceSlideData[] = [
   {
     id: "hr-services",
     number: "04",
-    title: "HR & Payroll Services",
-    name: "HR & Payroll Services",
+    title: "HR & Staffing Services",
+    name: "HR & Staffing Services",
     category: "Global Payroll & Talent Solutions",
     divisionLabel: "International Workforce Wing",
     tagline: "Multi-country international accounts staffing, statutory payroll, ESI/PF compliance, and executive corporate recruitment programs.",

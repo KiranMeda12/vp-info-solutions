@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/common/PageHeader";
 import { Container } from "@/components/common/Container";
 
 export const metadata: Metadata = {
-  title: "HR Services & International Payroll",
+  title: "HR & Staffing Services",
   description:
     "End-to-end recruitment, staffing, international payroll, statutory labour compliance, and overseas projects by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
 };
@@ -15,12 +15,12 @@ export default function HRServicesPage() {
   return (
     <div>
       <PageHeader
-        title="HR Services & Global Payroll"
+        title="HR & Staffing Services"
         subtitle="End-to-end recruitment, staffing, international payroll, statutory labour compliance, and overseas projects."
         badge="Human Resources Division"
         breadcrumbs={[
           { label: "Services", href: "/services" },
-          { label: "HR Services" },
+          { label: "HR & Staffing Services" },
         ]}
       />
 
