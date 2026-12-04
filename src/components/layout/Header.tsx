@@ -144,7 +144,7 @@ export function Header() {
                           <div className="flex items-center gap-1.5">
                             <span className="w-2 h-2 rounded-full bg-[#EAB308] animate-pulse" />
                             <span className="text-[11px] font-black text-[#FDE047] uppercase tracking-wider">
-                              6 Core Verticals
+                              {CORE_VERTICALS.length} Core Verticals
                             </span>
                           </div>
                           <Link
@@ -256,7 +256,7 @@ export function Header() {
                           href="/services"
                           className="flex items-center justify-between px-3 py-2 text-xs font-black text-[#FDE047] bg-[#0c355b] rounded-lg border border-blue-800/80 hover:border-[#2DD4BF]"
                         >
-                          <span>Explore All 6 Verticals</span>
+                          <span>Explore All {CORE_VERTICALS.length} Verticals</span>
                           <ArrowRight className="w-3.5 h-3.5 text-[#EAB308]" />
                         </Link>
                         {CORE_VERTICALS.map((vertical) => (
