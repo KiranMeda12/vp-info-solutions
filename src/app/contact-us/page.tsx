@@ -216,7 +216,7 @@ function ContactFormInner() {
                     </div>
                     <div>
                       <div className="text-[10px] text-teal-800 font-black uppercase tracking-wider flex items-center gap-1.5">
-                        <span>Registered Office</span>
+                        <span>Registered Office (NRI Layout)</span>
                         <span className="w-1.5 h-1.5 rounded-full bg-[#0d766e]" />
                       </div>
                       <div className="font-semibold text-slate-800 leading-relaxed mt-0.5 text-xs">
@@ -251,7 +251,7 @@ function ContactFormInner() {
                     </div>
                     <div>
                       <div className="text-[10px] text-amber-800 font-black uppercase tracking-wider flex items-center gap-1.5">
-                        <span>Branch 1</span>
+                        <span>Branch Office (HRBR Layout)</span>
                         <span className="w-1.5 h-1.5 rounded-full bg-[#d4af37]" />
                       </div>
                       <div className="font-semibold text-slate-800 leading-relaxed mt-0.5 text-xs">
@@ -306,12 +306,6 @@ function ContactFormInner() {
                       <div className="text-[10px] text-slate-400 font-black uppercase tracking-wider">
                         Official Corporate Emails
                       </div>
-                      <a
-                        href={`mailto:${COMPANY_INFO.email}`}
-                        className="font-bold text-navy-950 hover:text-[#0d766e] transition block break-all"
-                      >
-                        {COMPANY_INFO.email}
-                      </a>
                       <a
                         href={`mailto:${COMPANY_INFO.careerEmail}`}
                         className="font-bold text-navy-950 hover:text-[#0d766e] transition block break-all"
@@ -566,7 +560,7 @@ function ContactFormInner() {
                         required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="e.g. vpinfosol2025@gmail.com"
+                        placeholder="e.g. yourname@company.com"
                         className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 bg-white text-xs sm:text-sm text-slate-800 placeholder-slate-400 focus:border-[#0d766e] focus:ring-1 focus:ring-[#0d766e] outline-none shadow-xs"
                       />
                     </div>
@@ -606,7 +600,7 @@ function ContactFormInner() {
                     Office Locations & Interactive Maps
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-800 font-bold mt-0.5">
-                    Registered Office (Horamavu) &amp; Branch 1 (Kalyan Nagar)
+                    Registered Office (NRI Layout) &amp; Branch Office (HRBR Layout)
                   </p>
                 </div>
 
@@ -617,7 +611,7 @@ function ContactFormInner() {
                         <Navigation className="w-4 h-4" />
                       </div>
                       <span className="text-xs font-black text-navy-950 uppercase tracking-tight">
-                        {selectedLocation === "registered" ? "Registered Office Map" : "Branch 1 Map"}
+                        {selectedLocation === "registered" ? "Registered Office Map (NRI Layout)" : "Branch Office Map (HRBR Layout)"}
                       </span>
                     </div>
 
@@ -645,7 +639,7 @@ function ContactFormInner() {
                               : "text-slate-600 hover:text-navy-950"
                           )}
                         >
-                          Branch 1
+                          Branch Office
                         </button>
                       </div>
 
@@ -672,7 +666,7 @@ function ContactFormInner() {
                       title={
                         selectedLocation === "registered"
                           ? "Registered Office Location Map"
-                          : "Branch 1 Location Map"
+                          : "Branch Office Location Map"
                       }
                       src={
                         selectedLocation === "registered"

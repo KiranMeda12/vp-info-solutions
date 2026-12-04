@@ -147,11 +147,11 @@ export function Footer() {
                 <MapPin className="w-3.5 h-3.5 text-[#2DD4BF] shrink-0 mt-0.5" />
                 <div className="text-xs space-y-1">
                   <div>
-                    <span className="text-[10px] text-[#2DD4BF] font-bold uppercase tracking-wider block">Registered Office:</span>
+                    <span className="text-[10px] text-[#2DD4BF] font-bold uppercase tracking-wider block">Registered Office (NRI Layout):</span>
                     <span className="text-[11.5px] leading-relaxed text-slate-300">{COMPANY_INFO.registeredOffice}</span>
                   </div>
                   <div className="pt-0.5">
-                    <span className="text-[10px] text-[#EAB308] font-bold uppercase tracking-wider block">Branch 1:</span>
+                    <span className="text-[10px] text-[#EAB308] font-bold uppercase tracking-wider block">Branch Office (HRBR Layout):</span>
                     <span className="text-[11.5px] leading-relaxed text-slate-300">{COMPANY_INFO.branch1}</span>
                   </div>
                 </div>
