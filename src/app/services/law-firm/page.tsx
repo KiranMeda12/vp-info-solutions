@@ -350,11 +350,11 @@ export default function LawFirmPage() {
               </ol>
             </nav>
 
-            {/* Badge */}
-            <div className="hero-animate-badge">
-              <div className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-white/95 text-[#0d766e] text-[10.5px] sm:text-xs font-extrabold uppercase tracking-wider border border-[#0d766e]/30 shadow-xs backdrop-blur-sm">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
-                <span>Vinoda Prabhakar Law Firm • Legal, Financial &amp; Corporate Solutions</span>
+            {/* Badge - Forced to a single line on mobile & desktop */}
+            <div className="hero-animate-badge overflow-x-auto no-scrollbar py-0.5">
+              <div className="inline-flex items-center gap-1 sm:gap-1.5 px-2 py-0.5 sm:px-3 sm:py-1 rounded-full bg-white/95 text-[#0d766e] text-[7.5px] xs:text-[8.5px] sm:text-[11px] md:text-[9px] lg:text-[10.5px] xl:text-[11.5px] font-extrabold uppercase tracking-tight sm:tracking-normal xl:tracking-wider border border-[#0d766e]/30 shadow-xs backdrop-blur-sm whitespace-nowrap">
+                <ShieldCheck className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#0d766e] shrink-0" />
+                <span className="whitespace-nowrap">Vinoda Prabhakar Law Firm • Legal, Financial &amp; Corporate Solutions</span>
               </div>
             </div>
 
