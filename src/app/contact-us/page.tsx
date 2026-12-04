@@ -297,20 +297,32 @@ function ContactFormInner() {
                     </div>
                   </div>
 
-                  {/* Official Corporate Email */}
+                  {/* Official Corporate Emails */}
                   <div className="flex items-start gap-3">
                     <div className="p-2 rounded-lg bg-teal-50 border border-teal-100 text-[#0d766e] shrink-0 mt-0.5">
                       <Mail className="w-4 h-4" />
                     </div>
-                    <div>
+                    <div className="min-w-0 space-y-1">
                       <div className="text-[10px] text-slate-400 font-black uppercase tracking-wider">
-                        Official Corporate Email
+                        Official Corporate Emails
                       </div>
                       <a
                         href={`mailto:${COMPANY_INFO.email}`}
-                        className="font-bold text-navy-950 hover:text-[#0d766e] transition block mt-0.5"
+                        className="font-bold text-navy-950 hover:text-[#0d766e] transition block break-all"
                       >
                         {COMPANY_INFO.email}
+                      </a>
+                      <a
+                        href={`mailto:${COMPANY_INFO.careerEmail}`}
+                        className="font-bold text-navy-950 hover:text-[#0d766e] transition block break-all"
+                      >
+                        {COMPANY_INFO.careerEmail}
+                      </a>
+                      <a
+                        href={`mailto:${COMPANY_INFO.hrEmail}`}
+                        className="font-bold text-navy-950 hover:text-[#0d766e] transition block break-all"
+                      >
+                        {COMPANY_INFO.hrEmail}
                       </a>
                     </div>
                   </div>
