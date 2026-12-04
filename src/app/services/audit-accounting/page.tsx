@@ -28,6 +28,17 @@ export const metadata: Metadata = {
   title: "Audit & Accounting Services | Taxation, Assurance & Tax Litigation",
   description:
     "Comprehensive Taxation Services, Auditing & Assurance, Accounting & Financial Management, and Tax Litigation Support from GST notices to Supreme Court appeals.",
+  keywords: [
+    "Audit and Accounting Services Bengaluru",
+    "Taxation Services Bengaluru",
+    "GST Registration and Returns GSTR-1 3B 9 9C",
+    "GST Notice DRC-01 DRC-07 Reply",
+    "Internal and Statutory Audit Support",
+    "Bookkeeping P&L Balance Sheet MIS Reports",
+    "Income Tax Litigation CIT(A) ITAT",
+    "GSTAT Tribunal and High Court Tax Writ",
+  ],
+  alternates: { canonical: "/services/audit-accounting" },
 };
 
 // 1. Core Audit, Accounting & Taxation Divisions

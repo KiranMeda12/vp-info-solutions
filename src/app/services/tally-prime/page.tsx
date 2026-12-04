@@ -41,6 +41,18 @@ export const metadata: Metadata = {
   title: "Tally Prime Services & Solutions | Official Partner",
   description:
     "Authorized Tally Prime Partner in Bengaluru providing software sales, implementation, cloud hosting, custom TDL modules, GST configuration, and AMC technical support.",
+  keywords: [
+    "Authorized Tally Prime Partner Bengaluru",
+    "Tally Prime Sales and Licensing",
+    "Tally Prime on Cloud Hosting",
+    "Tally TDL Customization Bengaluru",
+    "Tally Prime AMC Support",
+    "Tally Prime Server Implementation",
+    "Tally TSS Renewal",
+    "Tally GST e-Invoicing e-Way Bill",
+    "Tally Prime Horamavu Kalyan Nagar",
+  ],
+  alternates: { canonical: "/services/tally-prime" },
 };
 
 // 18 Core Tally Prime Services

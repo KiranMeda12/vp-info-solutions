@@ -29,6 +29,18 @@ export const metadata: Metadata = {
   title: "Vinoda Prabhakar Law Firm | Comprehensive Legal, Financial & Corporate Solutions",
   description:
     "Vinoda Prabhakar Law Firm provides comprehensive legal consultation, civil & commercial litigation, GST & Income Tax Tribunal proceedings, loan documentation, and corporate compliance in Bengaluru.",
+  keywords: [
+    "Vinoda Prabhakar Law Firm",
+    "VP Law Firm Bengaluru",
+    "Civil and Commercial Litigation Bengaluru",
+    "Property and Real Estate Lawyer Bengaluru",
+    "GST and Income Tax Litigation Advocate",
+    "GSTAT and ITAT Tribunal Appeals",
+    "High Court Writ Petitions Karnataka",
+    "Loan Documentation and Legal Due Diligence",
+    "Company Incorporation and ROC Compliance",
+  ],
+  alternates: { canonical: "/services/law-firm" },
 };
 
 // 1. Core Service Divisions

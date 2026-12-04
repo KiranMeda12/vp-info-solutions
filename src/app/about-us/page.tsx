@@ -30,7 +30,16 @@ import { COMPANY_INFO } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "About Us | Vinoda Prabhakar Info Solutions Private Limited",
   description:
-    "Integrated Professional Services across Legal, Finance, Taxation, Media, HR Consulting, and Corporate Solutions. Established leadership with multidisciplinary excellence.",
+    "Integrated Professional Services across Legal, Finance, Taxation, Media, HR Consulting, and Corporate Solutions. 28+ Years of Leadership by Mr. HR Prabhakar & Mrs. Vinoda Prabhakar.",
+  keywords: [
+    "About Vinoda Prabhakar Info Solutions",
+    "HR Prabhakar",
+    "Vinoda Prabhakar",
+    "H.R. Prabhakar & Co",
+    "VP Info Solutions Bengaluru 28 Years",
+    "Tally Prime Solutions Bengaluru",
+  ],
+  alternates: { canonical: "/about-us" },
 };
 
 const CORE_DIVISIONS_LIST = [

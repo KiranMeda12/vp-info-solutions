@@ -7,9 +7,16 @@ import { Container } from "@/components/common/Container";
 import { ESTEEMED_CLIENTS, COMPANY_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Our Esteemed Clients",
+  title: "Our Esteemed Clients | Government, Regulatory & Corporate Partners",
   description:
-    "Trusted by Government Bodies, Public Departments & Corporate Enterprises - Vinoda Prabhakar Info Solutions Pvt. Ltd.",
+    "Trusted by Reserve Bank of India (RBI), Income Tax Department, CBIC, PWD Karnataka, Commercial Tax Department, SDLG India, and corporate enterprises.",
+  keywords: [
+    "VP Info Solutions Clients",
+    "RBI Income Tax Department CBIC Vendor",
+    "Government of Karnataka Corporate Consulting",
+    "SDLG India Tally Partner",
+  ],
+  alternates: { canonical: "/our-clients" },
 };
 
 export default function OurClientsPage() {

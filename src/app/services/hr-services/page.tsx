@@ -9,6 +9,14 @@ export const metadata: Metadata = {
   title: "HR & Staffing Services",
   description:
     "End-to-end recruitment, staffing, international payroll, statutory labour compliance, and overseas projects by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
+  keywords: [
+    "HR and Staffing Services Bengaluru",
+    "Talent Acquisition and Executive Staffing",
+    "Manpower Consultancy Bengaluru",
+    "Statutory Labour Compliance PF ESIC PT",
+    "International Payroll and Overseas Staffing",
+  ],
+  alternates: { canonical: "/services/hr-services" },
 };
 
 export default function HRServicesPage() {

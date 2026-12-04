@@ -7,8 +7,18 @@ import { Container } from "@/components/common/Container";
 import { COMPANY_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Media House Services",
-  description: "Corporate branding, digital content production, media strategy, and comprehensive communication solutions.",
+  title: "Media House Services | Commercial Video, Podcasts & Sakkat Suddi",
+  description:
+    "Corporate branding, digital documentaries, commercial ad shoots, TV/radio jingles, podcasts, and social media campaigns by Vinoda Prabhakar Info Solutions (Sakkat Suddi).",
+  keywords: [
+    "VP Media House Bengaluru",
+    "Sakkat Suddi YouTube Channel",
+    "Commercial Ad Production Bengaluru",
+    "Digital Documentaries and Podcasts",
+    "FM Radio Jingles and TV Campaigns",
+    "Corporate Video Production Bengaluru",
+  ],
+  alternates: { canonical: "/services/media-house" },
 };
 
 export default function MediaHousePage() {

@@ -12,9 +12,17 @@ import { Container } from "@/components/common/Container";
 import { CAREER_OPENINGS, COMPANY_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Careers & Talent Development",
+  title: "Careers & Talent Development | Bengaluru Jobs",
   description:
-    "Join our expanding team at Vinoda Prabhakar Info Solutions Pvt. Ltd. Professional career opportunities in Accounts, HR, Tally & Cloud, Law, and Media.",
+    "Join our expanding team at Vinoda Prabhakar Info Solutions Pvt. Ltd. Professional career opportunities in Accounts, HR & Staffing, Tally & Cloud, Law, and Media.",
+  keywords: [
+    "VP Info Solutions Careers",
+    "Tally and Cloud Specialist Jobs Bengaluru",
+    "Audit Associate Jobs Bengaluru",
+    "Legal Associate Jobs Bengaluru",
+    "careeratvpinfo@vpinfosolutions.com",
+  ],
+  alternates: { canonical: "/careers" },
 };
 
 export default function CareersPage() {
