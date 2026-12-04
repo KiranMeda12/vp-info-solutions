@@ -18,7 +18,6 @@ import {
   Scale,
   Landmark,
   FileText,
-  Info,
 } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { COMPANY_INFO, getWhatsAppUrl } from "@/lib/constants";
@@ -571,7 +570,7 @@ export default function AuditAccountingPage() {
         </Container>
       </section>
 
-      {/* SECTION 5: OUR COMMITMENT, PROFESSIONAL NOTE & CTA */}
+      {/* SECTION 5: OUR COMMITMENT & CTA */}
       <section className="relative py-14 sm:py-16 bg-gradient-to-b from-[#f8fafc] via-[#f0f9f8]/60 to-[#f8fafc] overflow-hidden">
         <Container className="relative z-10 w-full">
           <div className="max-w-4xl mx-auto space-y-6">
@@ -589,14 +588,6 @@ export default function AuditAccountingPage() {
                   From GST Notices to Supreme Court Appeals – Comprehensive Tax Litigation Support Under One Roof.
                 </p>
               </div>
-            </div>
-
-            {/* Professional Note */}
-            <div className="flex items-start gap-3 p-4 sm:p-5 rounded-xl bg-amber-50/80 border border-amber-200/90 text-xs sm:text-[13px] text-slate-800 leading-relaxed">
-              <Info className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
-              <p>
-                <strong className="text-navy-950 font-bold">Professional note:</strong> Court appearances and pleadings are undertaken through appropriately qualified advocates and Advocates-on-Record, wherever required under applicable law.
-              </p>
             </div>
 
             {/* Bottom Contact CTA Box */}
