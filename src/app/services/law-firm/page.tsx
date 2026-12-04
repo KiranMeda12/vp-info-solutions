@@ -490,11 +490,6 @@ export default function LawFirmPage() {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#5EEAD4_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none" />
         <Container className="relative z-10 w-full text-center">
           <div className="max-w-4xl mx-auto space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-[#5EEAD4] text-xs font-bold uppercase tracking-wider backdrop-blur-sm">
-              <Award className="w-3.5 h-3.5 text-[#EAB308]" />
-              <span>One Firm. Three Professional Divisions. Comprehensive Solutions.</span>
-            </div>
-
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading text-white tracking-tight uppercase">
               YOUR ONE-STOP PROFESSIONAL PARTNER
             </h2>
