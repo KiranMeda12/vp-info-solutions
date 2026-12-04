@@ -83,7 +83,7 @@ export const SLIDER_SERVICES: ServiceSlideData[] = [
     category: "Statutory Audits & Tax Compliance",
     divisionLabel: "Chartered Financial Wing",
     tagline: "Statutory audits, direct and indirect tax filing, bank reconciliation, financial statements, and monthly MIS reporting.",
-    image: "https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80",
+    image: "/audit-slider.jpg",
     metric1: { label: "LEGACY", value: "28+ Yrs" },
     metric2: { label: "ACCURACY", value: "100%" },
     metric3: { label: "FILINGS", value: "IT & GST" },
