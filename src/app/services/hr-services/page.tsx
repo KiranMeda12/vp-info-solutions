@@ -49,19 +49,19 @@ export default function HRServicesPage() {
           <div className="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#f4f9f9] via-[#f4f9f9]/60 to-transparent pointer-events-none" />
         </div>
 
-        {/* Desktop Full-Height Uncropped Square Photo Pinned Right (exact 1:1 ratio matching 1024x1024) */}
-        <div className="hidden md:block absolute inset-y-0 right-0 h-full aspect-square pointer-events-none select-none">
+        {/* Desktop Wider Chamber Photo Pinned Right (fills right 60% cleanly while preserving all faces & chart) */}
+        <div className="hidden md:block absolute inset-y-0 right-0 w-[64%] lg:w-[62%] xl:w-[60%] pointer-events-none select-none">
           <img
             src="/hr-hero.jpg"
             alt="VP Info Solutions HR & Staffing Services Team"
-            className="w-full h-full object-cover object-center"
+            className="w-full h-full object-cover object-[center_44%]"
           />
           {/* Feather the left edge of the photo seamlessly into the hero canvas */}
-          <div className="absolute inset-y-0 left-0 w-36 lg:w-48 bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/75 to-transparent" />
+          <div className="absolute inset-y-0 left-0 w-40 lg:w-56 bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/80 to-transparent" />
         </div>
 
         {/* Desktop contrast wash behind the text column */}
-        <div className="hidden md:block absolute inset-y-0 left-0 w-[62%] lg:w-[58%] xl:w-[55%] bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/95 to-transparent pointer-events-none" />
+        <div className="hidden md:block absolute inset-y-0 left-0 w-[56%] lg:w-[52%] xl:w-[48%] bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/95 to-transparent pointer-events-none" />
 
         <Container className="relative z-10 w-full pt-3 md:pt-0">
           <div className="w-full md:max-w-[54%] lg:max-w-[52%] xl:max-w-[50%] space-y-2.5 sm:space-y-3">
@@ -145,7 +145,7 @@ export default function HRServicesPage() {
         <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(#0d766e_1px,transparent_1px)] [background-size:22px_22px] pointer-events-none" />
 
         <Container className="relative z-10 w-full">
-          <div className="max-w-4xl mx-auto space-y-8">
+          <div className="w-full space-y-8">
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs hover:border-[#0d766e] transition-all">
               <div className="flex items-center gap-2.5 mb-4">
                 <div className="w-10 h-10 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center">
