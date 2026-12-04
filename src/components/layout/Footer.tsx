@@ -198,7 +198,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="pt-2 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-3 text-center sm:text-left">
           <p className="text-slate-300">
-            Designed &amp; Developed by <span className="text-[#2DD4BF] font-semibold">Kiran M.</span> © 2026 VP Info Solutions Pvt. Ltd.
+            Designed &amp; Developed by <span className="text-[#2DD4BF] font-semibold">Kiran M.</span> © 2026 VP Info Solutions Pvt. Ltd. All rights reserved.
           </p>
           <div className="flex items-center space-x-5">
             <Link href="/privacy-policy" className="hover:text-[#2DD4BF] transition">
