@@ -304,23 +304,23 @@ export default function LawFirmPage() {
   return (
     <div className="w-full">
       {/* Signature Corporate Hero Banner with Dedicated Law Firm Photo Background */}
-      <section className="relative w-full overflow-hidden min-h-[350px] sm:min-h-[400px] md:min-h-[460px] flex items-center bg-[#f0f9fa] border-b border-slate-200 py-6 sm:py-10">
-        {/* Full 16:9 Law Firm Background Image */}
+      <section className="relative w-full overflow-hidden min-h-[360px] sm:min-h-[420px] md:min-h-[480px] lg:min-h-[520px] flex items-center bg-[#f0f9fa] border-b border-slate-200 py-6 sm:py-10">
+        {/* Custom Law Firm Chamber Background Image */}
         <div
-          className="absolute inset-0 bg-cover bg-center md:bg-right bg-no-repeat"
+          className="absolute inset-0 bg-cover bg-[position:70%_18%] md:bg-[position:right_18%] bg-no-repeat"
           style={{
             backgroundImage: "url('/law-firm-hero.jpg')",
           }}
         />
 
-        {/* Desktop smooth luminous wash on the left */}
-        <div className="hidden md:block absolute inset-y-0 left-0 w-full lg:w-[65%] bg-gradient-to-r from-white/90 via-white/60 to-transparent pointer-events-none" />
+        {/* Desktop smooth luminous wash on the left so text stays crisp while leaving the right wall plaque clear */}
+        <div className="hidden md:block absolute inset-y-0 left-0 w-full md:w-[62%] lg:w-[58%] bg-gradient-to-r from-white/95 via-white/75 to-transparent pointer-events-none" />
 
         {/* Mobile luminous ambient wash */}
-        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/80 via-white/55 to-white/65 pointer-events-none" />
+        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/85 via-white/60 to-white/70 pointer-events-none" />
 
         <Container className="relative z-10 w-full">
-          <div className="w-full md:max-w-[65%] lg:max-w-[60%] xl:max-w-[56%] space-y-2.5 sm:space-y-3">
+          <div className="w-full md:max-w-[58%] lg:max-w-[54%] xl:max-w-[50%] space-y-2.5 sm:space-y-3">
             {/* Breadcrumb Navigation */}
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center space-x-2 text-xs font-semibold text-slate-700">
