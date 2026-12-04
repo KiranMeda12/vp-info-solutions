@@ -485,33 +485,6 @@ export default function LawFirmPage() {
         </Container>
       </section>
 
-      {/* SECTION 2: ONE-STOP PROFESSIONAL PARTNER BANNER */}
-      <section className="relative py-12 bg-gradient-to-r from-[#0a2745] via-[#0d3b66] to-[#0a2745] text-white overflow-hidden border-b border-navy-900">
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#5EEAD4_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none" />
-        <Container className="relative z-10 w-full text-center">
-          <div className="max-w-4xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading text-white tracking-tight uppercase">
-              YOUR ONE-STOP PROFESSIONAL PARTNER
-            </h2>
-
-            <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-normal max-w-3xl mx-auto">
-              Whether you are an individual seeking legal assistance, an entrepreneur establishing a new venture, a startup building its business foundation or a corporate organisation managing complex legal and compliance requirements, we provide coordinated professional support to help you move forward with confidence.
-            </p>
-
-            <div className="pt-3">
-              <div className="inline-block p-4 sm:p-5 rounded-2xl bg-white/5 border border-white/15 backdrop-blur-md">
-                <p className="text-base sm:text-lg font-black tracking-wide text-white uppercase font-heading">
-                  VINODA PRABHAKAR LAW FIRM
-                </p>
-                <p className="text-xs sm:text-sm font-extrabold text-[#EAB308] tracking-widest uppercase mt-1">
-                  LEGAL EXPERTISE | FINANCIAL SUPPORT | BUSINESS SOLUTIONS
-                </p>
-              </div>
-            </div>
-          </div>
-        </Container>
-      </section>
-
       {/* SECTION 3: ADDITIONAL LEGAL & BUSINESS SERVICES - Matching Tally Prime Signature Backdrop */}
       <section className="relative py-14 sm:py-16 bg-gradient-to-b from-[#f8fafc] via-[#f0f9f8]/60 to-[#f8fafc] border-b border-slate-200 overflow-hidden">
         {/* Subtle ambient radiant glow matching Tally Prime */}
