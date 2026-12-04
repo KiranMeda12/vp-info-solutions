@@ -3,31 +3,172 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/common/WhatsAppButton";
-import { COMPANY_INFO } from "@/lib/constants";
+import { COMPANY_INFO, CORE_VERTICALS, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: `${COMPANY_INFO.name} | Corporate Consulting & Professional Services`,
+    default: `${COMPANY_INFO.name} | Tally Prime, Audit, Law Firm, HR & Media Solutions`,
     template: `%s | ${COMPANY_INFO.shortName}`,
   },
   description:
-    "Leading corporate enterprise providing multi-division excellence in Tally Prime software, legal consultancy, auditing & CA services, corporate advisory, and media production.",
+    "Vinoda Prabhakar Info Solutions Pvt. Ltd. (28+ Years Leadership, Bengaluru) — Authorized Tally Prime Partner, Audit & Accounting, GST & Income Tax Litigation, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Media House.",
   keywords: [
-    "Tally Prime",
-    "Law Firm Services",
-    "Auditor & CA Services",
-    "GR Consultancy",
-    "Media House",
-    "Corporate Consulting",
-    "Taxation & Compliance",
-    "Business Advisory",
-    "Vinoda Prabhakar",
+    "Vinoda Prabhakar Info Solutions",
+    "VP Info Solutions",
+    "Vinoda Prabhakar Law Firm",
+    "Authorized Tally Prime Partner Bengaluru",
+    "Tally Prime on Cloud",
+    "Tally TDL Customization",
+    "Audit and Accounting Services Bengaluru",
+    "GST Litigation and Appeals",
+    "GSTAT Tribunal Appeals",
+    "Income Tax Litigation ITAT",
+    "High Court Tax Writ Petitions",
+    "HR and Staffing Services Bengaluru",
+    "Sakkat Suddi Media House",
+    "NRI Layout Horamavu",
+    "HRBR Layout Kalyan Nagar",
+    "Corporate Consulting Bengaluru",
   ],
-  authors: [{ name: COMPANY_INFO.name }],
+  authors: [{ name: COMPANY_INFO.name, url: SITE_URL }],
+  creator: COMPANY_INFO.name,
+  publisher: COMPANY_INFO.name,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: SITE_URL,
+    siteName: COMPANY_INFO.name,
+    title: `${COMPANY_INFO.name} | Corporate Consulting & Professional Services`,
+    description:
+      "28+ years of industry leadership in Tally Prime, Audit & Taxation, High Court & Tax Litigation (VP Law Firm), HR & Staffing, and Media Production in Bengaluru.",
+    images: [
+      {
+        url: "/hero-bg.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Vinoda Prabhakar Info Solutions Pvt. Ltd. — Corporate Consulting & Professional Services",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${COMPANY_INFO.name} | Corporate Consulting & Professional Services`,
+    description:
+      "Authorized Tally Prime Partner, Audit & Tax Litigation, VP Law Firm, HR & Staffing, and Media Production in Bengaluru.",
+    images: ["/hero-bg.jpg"],
+  },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: COMPANY_INFO.name,
+      alternateName: COMPANY_INFO.shortName,
+      url: SITE_URL,
+      logo: `${SITE_URL}/hero-bg.jpg`,
+      telephone: COMPANY_INFO.phone,
+      email: COMPANY_INFO.email,
+      founders: [
+        { "@type": "Person", name: "Mr. HR Prabhakar" },
+        { "@type": "Person", name: "Mrs. Vinoda Prabhakar" },
+      ],
+      sameAs: [
+        COMPANY_INFO.socials.facebookCorporate,
+        COMPANY_INFO.socials.instagramCorporate,
+        COMPANY_INFO.socials.instagramMedia,
+        COMPANY_INFO.socials.youtubeMedia,
+      ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Core Corporate Service Verticals",
+        itemListElement: CORE_VERTICALS.map((v, idx) => ({
+          "@type": "Offer",
+          position: idx + 1,
+          itemOffered: {
+            "@type": "Service",
+            name: v.name,
+            description: v.tagline,
+            url: `${SITE_URL}${v.href}`,
+          },
+        })),
+      },
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${SITE_URL}/#registered-office`,
+      name: `${COMPANY_INFO.shortName} - Registered Office (NRI Layout)`,
+      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      url: SITE_URL,
+      image: `${SITE_URL}/hero-bg.jpg`,
+      telephone: COMPANY_INFO.phone,
+      email: COMPANY_INFO.email,
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "238, Vaibhav Sadan, 12th Main, NRI Layout, Kalkere Extn, Horamavu Post",
+        addressLocality: "Bengaluru",
+        addressRegion: "KA",
+        postalCode: "560043",
+        addressCountry: "IN",
+      },
+      openingHoursSpecification: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "09:30",
+        closes: "17:30",
+      },
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": `${SITE_URL}/#branch-office`,
+      name: `${COMPANY_INFO.shortName} - Branch Office (HRBR Layout)`,
+      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      url: `${SITE_URL}/contact-us`,
+      image: `${SITE_URL}/contact-bg.jpg`,
+      telephone: COMPANY_INFO.phone,
+      email: COMPANY_INFO.careerEmail,
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "209, 9th A Main Rd, HRBR Layout 1st Block, HRBR Layout, Kalyan Nagar",
+        addressLocality: "Bengaluru",
+        addressRegion: "KA",
+        postalCode: "560043",
+        addressCountry: "IN",
+      },
+      openingHoursSpecification: {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "09:30",
+        closes: "17:30",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      url: SITE_URL,
+      name: COMPANY_INFO.name,
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -38,6 +179,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full">
       <body className="flex min-h-full flex-col font-sans bg-[#061224] text-slate-800 antialiased overflow-x-hidden w-full max-w-[100vw]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

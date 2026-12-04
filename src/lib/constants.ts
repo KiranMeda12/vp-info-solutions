@@ -1,3 +1,6 @@
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://vp-info-solutions-theta.vercel.app";
+
 export const COMPANY_INFO = {
   name: "VINODA PRABHAKAR INFO SOLUTIONS PVT. LTD.",
   shortName: "VP Info Solutions",
