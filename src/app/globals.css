@@ -100,3 +100,95 @@ body {
 .hero-brand-glow {
   animation: heroSoftGlow 4s ease-in-out infinite;
 }
+
+/* Global Body Readability Boost (strictly scoped to <main> and <footer>, leaving <header> unchanged) */
+main .text-\[11px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *):not(.hero-animate-metrics *),
+main .text-\[11\.5px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *):not(.hero-animate-metrics *) {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+main .text-xs:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *):not(.hero-animate-metrics *) {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+main .text-\[13px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *),
+main .text-\[13\.5px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+main .text-sm:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+  font-size: 1.03125rem;
+  line-height: 1.65;
+}
+
+main .text-\[14\.5px\]:not(.whitespace-nowrap),
+main .text-\[15px\]:not(.whitespace-nowrap) {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+main .text-base:not(.whitespace-nowrap) {
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  main .sm\:text-xs:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  main .sm\:text-\[13px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *),
+  main .sm\:text-\[13\.5px\]:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  main .sm\:text-sm:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+    font-size: 1.03125rem;
+    line-height: 1.65;
+  }
+
+  main .sm\:text-base:not(.whitespace-nowrap) {
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+}
+
+@media (min-width: 768px) {
+  main .md\:text-sm:not(.whitespace-nowrap):not(.hero-animate-badge *):not(.hero-animate-buttons *):not(.hero-animate-subtitle *) {
+    font-size: 1.03125rem;
+    line-height: 1.65;
+  }
+
+  main .md\:text-\[14\.5px\]:not(.whitespace-nowrap) {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+
+  main .md\:text-base:not(.whitespace-nowrap) {
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+}
+
+footer .text-\[11px\],
+footer .text-\[11\.5px\] {
+  font-size: 0.84375rem;
+  line-height: 1.55;
+}
+
+footer .text-xs {
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+@media (min-width: 640px) {
+  footer .sm\:text-sm {
+    font-size: 0.96875rem;
+    line-height: 1.6;
+  }
+}
