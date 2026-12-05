@@ -270,23 +270,33 @@ export default function TallyPrimePage() {
   return (
     <div className="w-full">
       {/* Signature Corporate Hero Banner with Dedicated Tally Prime Photo */}
-      <section className="relative w-full overflow-hidden min-h-[350px] sm:min-h-[400px] md:min-h-[460px] flex items-center bg-[#f0f9fa] border-b border-slate-200 py-6 sm:py-10">
-        {/* Full 16:9 Custom Tally Background Image */}
-        <div
-          className="absolute inset-0 bg-cover bg-[position:75%_center] md:bg-right bg-no-repeat"
-          style={{
-            backgroundImage: "url('/tally-services-hero.jpg')",
-          }}
-        />
+      <section className="relative w-full overflow-hidden bg-[#f4f9f9] border-b border-slate-200 md:min-h-[450px] lg:min-h-[490px] xl:min-h-[510px] flex flex-col md:flex-row md:items-center pb-7 md:py-10">
+        {/* Mobile Full-Fit 16:9 Tally Banner */}
+        <div className="md:hidden relative w-full aspect-video overflow-hidden shrink-0">
+          <img
+            src="/tally-services-hero.jpg"
+            alt="Authorized Tally Prime Partner - Services & Solutions"
+            className="w-full h-full object-cover object-center"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#f4f9f9] via-[#f4f9f9]/60 to-transparent pointer-events-none" />
+        </div>
 
-        {/* Desktop smooth luminous wash on the left */}
-        <div className="hidden md:block absolute inset-y-0 left-0 w-full lg:w-[62%] bg-gradient-to-r from-white/80 via-white/50 to-transparent pointer-events-none" />
+        {/* Desktop Full-Height 16:9 Tally Photo Pinned Right */}
+        <div className="hidden md:block absolute inset-y-0 right-0 h-full aspect-video pointer-events-none select-none">
+          <img
+            src="/tally-services-hero.jpg"
+            alt="Authorized Tally Prime Partner - Services & Solutions"
+            className="w-full h-full object-cover object-center"
+          />
+          {/* Feather the left edge seamlessly into the hero canvas */}
+          <div className="absolute inset-y-0 left-0 w-36 lg:w-48 bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/75 to-transparent" />
+        </div>
 
-        {/* Mobile luminous ambient wash: keeps the background picture visible while ensuring crisp contrast for clean typography */}
-        <div className="md:hidden absolute inset-0 bg-gradient-to-b from-white/70 via-white/45 to-white/55 pointer-events-none" />
+        {/* Desktop contrast wash behind the left text column */}
+        <div className="hidden md:block absolute inset-y-0 left-0 w-[52%] lg:w-[46%] xl:w-[44%] bg-gradient-to-r from-[#f4f9f9] via-[#f4f9f9]/95 to-transparent pointer-events-none" />
 
-        <Container className="relative z-10 w-full">
-          <div className="w-full md:max-w-[62%] lg:max-w-[58%] xl:max-w-[54%] space-y-2.5 sm:space-y-3">
+        <Container className="relative z-10 w-full pt-3 md:pt-0">
+          <div className="w-full md:max-w-[48%] lg:max-w-[46%] xl:max-w-[44%] space-y-2.5 sm:space-y-3">
             {/* Breadcrumb Navigation - Clean Natural Typography */}
             <nav aria-label="Breadcrumb">
               <ol className="flex items-center space-x-2 text-xs font-semibold text-slate-700">
