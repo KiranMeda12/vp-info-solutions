@@ -251,7 +251,7 @@ function ContactFormInner() {
                     </div>
                     <div>
                       <div className="text-[10px] text-amber-800 font-black uppercase tracking-wider flex items-center gap-1.5">
-                        <span>Branch Office — VP Law Firm (HRBR Layout)</span>
+                        <span>VP Law Firm (HRBR Layout)</span>
                         <span className="w-1.5 h-1.5 rounded-full bg-[#d4af37]" />
                       </div>
                       <div className="font-semibold text-slate-800 leading-relaxed mt-0.5 text-xs">
@@ -600,7 +600,7 @@ function ContactFormInner() {
                     Office Locations & Interactive Maps
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-800 font-bold mt-0.5">
-                    Registered Office (NRI Layout) &amp; Branch Office (VP Law Firm • HRBR Layout)
+                    Registered Office (NRI Layout) &amp; VP Law Firm (HRBR Layout)
                   </p>
                 </div>
 
@@ -611,7 +611,7 @@ function ContactFormInner() {
                         <Navigation className="w-4 h-4" />
                       </div>
                       <span className="text-xs font-black text-navy-950 uppercase tracking-tight">
-                        {selectedLocation === "registered" ? "Registered Office Map (NRI Layout)" : "Branch Office Map — VP Law Firm (HRBR Layout)"}
+                        {selectedLocation === "registered" ? "Registered Office Map (NRI Layout)" : "VP Law Firm Map (HRBR Layout)"}
                       </span>
                     </div>
 
@@ -639,7 +639,7 @@ function ContactFormInner() {
                               : "text-slate-600 hover:text-navy-950"
                           )}
                         >
-                          VP Law Firm (Branch)
+                          VP Law Firm
                         </button>
                       </div>
 
@@ -666,7 +666,7 @@ function ContactFormInner() {
                       title={
                         selectedLocation === "registered"
                           ? "Registered Office Location Map"
-                          : "Branch Office Location Map"
+                          : "VP Law Firm Location Map"
                       }
                       src={
                         selectedLocation === "registered"

@@ -149,7 +149,7 @@ export function Footer() {
                     <span className="text-[11.5px] leading-relaxed text-slate-300">{COMPANY_INFO.registeredOffice}</span>
                   </div>
                   <div className="pt-0.5">
-                    <span className="text-[10px] text-[#EAB308] font-bold uppercase tracking-wider block">Branch Office (HRBR Layout):</span>
+                    <span className="text-[10px] text-[#EAB308] font-bold uppercase tracking-wider block">VP Law Firm (HRBR Layout):</span>
                     <span className="text-[11.5px] leading-relaxed text-slate-300">{COMPANY_INFO.branch1}</span>
                   </div>
                 </div>

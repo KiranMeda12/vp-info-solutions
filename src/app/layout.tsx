@@ -176,7 +176,7 @@ const jsonLd = {
     {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#branch-office`,
-      name: `${COMPANY_INFO.shortName} - Branch Office (HRBR Layout)`,
+      name: `${COMPANY_INFO.shortName} - VP Law Firm (HRBR Layout)`,
       parentOrganization: { "@id": `${SITE_URL}/#organization` },
       url: `${SITE_URL}/contact-us`,
       image: `${SITE_URL}/contact-bg.jpg`,
