@@ -25,6 +25,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Container } from "@/components/common/Container";
+import { PhotoGallery } from "@/components/about/PhotoGallery";
 import { COMPANY_INFO } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -388,6 +389,9 @@ export default function AboutUsPage() {
                 </div>
               </div>
             </div>
+
+            {/* 1c. PHOTO GALLERY */}
+            <PhotoGallery />
 
             {/* 2. VISION & MISSION */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
