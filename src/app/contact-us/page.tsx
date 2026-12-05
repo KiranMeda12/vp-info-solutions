@@ -216,7 +216,7 @@ function ContactFormInner() {
                     </div>
                     <div>
                       <div className="text-[10px] text-teal-800 font-black uppercase tracking-wider flex items-center gap-1.5">
-                        <span>Registered Office (NRI Layout)</span>
+                        <span>Registered Office — VP Law Firm (NRI Layout)</span>
                         <span className="w-1.5 h-1.5 rounded-full bg-[#0d766e]" />
                       </div>
                       <div className="font-semibold text-slate-800 leading-relaxed mt-0.5 text-xs">
@@ -600,7 +600,7 @@ function ContactFormInner() {
                     Office Locations & Interactive Maps
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-800 font-bold mt-0.5">
-                    Registered Office (NRI Layout) &amp; Branch Office (HRBR Layout)
+                    Registered Office (VP Law Firm • NRI Layout) &amp; Branch Office (HRBR Layout)
                   </p>
                 </div>
 
@@ -611,7 +611,7 @@ function ContactFormInner() {
                         <Navigation className="w-4 h-4" />
                       </div>
                       <span className="text-xs font-black text-navy-950 uppercase tracking-tight">
-                        {selectedLocation === "registered" ? "Registered Office Map (NRI Layout)" : "Branch Office Map (HRBR Layout)"}
+                        {selectedLocation === "registered" ? "Registered Office Map — VP Law Firm (NRI Layout)" : "Branch Office Map (HRBR Layout)"}
                       </span>
                     </div>
 
@@ -627,7 +627,7 @@ function ContactFormInner() {
                               : "text-slate-600 hover:text-navy-950"
                           )}
                         >
-                          Registered Office
+                          VP Law Firm (Regd. Office)
                         </button>
                         <button
                           type="button"
