@@ -25,11 +25,11 @@ import { Container } from "@/components/common/Container";
 import { COMPANY_INFO, getWhatsAppUrl } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Audit & Accounting Services | Taxation, Assurance & Tax Litigation",
+  title: "GST & Income Tax Services | Auditing, Assurance & Tax Litigation",
   description:
-    "Comprehensive Taxation Services, Auditing & Assurance, Accounting & Financial Management, and Tax Litigation Support from GST notices to Supreme Court appeals.",
+    "Comprehensive GST & Income Tax Services, Auditing & Assurance, Accounting & Financial Management, and Tax Litigation Support from GST notices to Supreme Court appeals.",
   keywords: [
-    "Audit and Accounting Services Bengaluru",
+    "GST and Income Tax Services Bengaluru",
     "Taxation Services Bengaluru",
     "GST Registration and Returns GSTR-1 3B 9 9C",
     "GST Notice DRC-01 DRC-07 Reply",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 const CORE_SERVICE_DIVISIONS = [
   {
     number: "01",
-    title: "1. Taxation Services",
+    title: "1. GST / Income Tax Services",
     desc: "We provide end-to-end taxation services to ensure compliance with applicable tax laws and regulations.",
     icon: <FileSpreadsheet className="w-5 h-5 text-[#0d766e]" />,
     points: [
@@ -272,7 +272,7 @@ export default function AuditAccountingPage() {
                   </Link>
                 </li>
                 <li>/</li>
-                <li className="text-[#0d766e] font-extrabold">Audit &amp; Accounting</li>
+                <li className="text-[#0d766e] font-extrabold">GST &amp; Income Tax</li>
               </ol>
             </nav>
 
@@ -287,10 +287,10 @@ export default function AuditAccountingPage() {
             {/* Headline */}
             <h1 className="hero-animate-title font-heading text-2xl xs:text-3xl sm:text-4xl md:text-[38px] lg:text-[44px] font-black tracking-tight uppercase leading-[1.12]">
               <span className="text-navy-950 block drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
-                AUDIT &amp; ACCOUNTING
+                GST &amp; INCOME TAX
               </span>
               <span className="text-[#0d766e] block mt-0.5 drop-shadow-[0_1px_2px_rgba(255,255,255,0.95)]">
-                TAXATION &amp; LITIGATION
+                AUDIT &amp; LITIGATION
               </span>
             </h1>
 
@@ -339,7 +339,7 @@ export default function AuditAccountingPage() {
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
-              AUDIT, ACCOUNTING &amp; TAXATION DIVISIONS
+              GST, INCOME TAX &amp; AUDITING DIVISIONS
             </h2>
             <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto">
               Integrated compliance, statutory assurance, financial management, and departmental representation under one roof.

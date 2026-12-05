@@ -6,7 +6,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: COMPANY_INFO.name,
     short_name: COMPANY_INFO.shortName,
     description:
-      "Authorized Tally Prime Partner, Audit & Accounting, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Sakkat Suddi Media House in Bengaluru.",
+      "Authorized Tally Prime Partner, GST & Income Tax, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Sakkat Suddi Media House in Bengaluru.",
     start_url: "/",
     display: "standalone",
     background_color: "#061224",

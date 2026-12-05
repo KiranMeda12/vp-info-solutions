@@ -6,7 +6,7 @@ export const COMPANY_INFO = {
   shortName: "VP Info Solutions",
   founders: "Mr. HR Prabhakar & Mrs. Vinoda Prabhakar",
   experience: "28+ Years of Industry Leadership",
-  subServicesTagline: "Tally Prime Services • Audit & Accounting • VP Law Firm • HR & Staffing Services • Media House",
+  subServicesTagline: "Tally Prime Services • GST & Income Tax • VP Law Firm • HR & Staffing Services • Media House",
   phone: "+91 98452 28316",
   email: "hrmanager@vpinfosolutions.com",
   careerEmail: "careeratvpinfo@vpinfosolutions.com",
@@ -84,9 +84,9 @@ export const CORE_VERTICALS = [
   },
   {
     id: "audit-accounting",
-    title: "2. Audit & Accounting",
-    name: "Audit & Accounting",
-    shortTitle: "Audit & Accounting",
+    title: "2. GST & Income Tax",
+    name: "GST & Income Tax",
+    shortTitle: "GST & Income Tax",
     href: "/services/audit-accounting",
     tagline: "Statutory audits, tax filing, bank reconciliation, financial statements, and monthly MIS reporting.",
     features: [
@@ -150,7 +150,7 @@ export const CORE_VERTICALS = [
 export const DIVISIONS = CORE_VERTICALS;
 
 export const ENQUIRY_SERVICES = [
-  "Audit & Accounting",
+  "GST & Income Tax",
   "GST Appeals",
   "GST Registration",
   "GST Returns Filing",
@@ -244,7 +244,7 @@ export const CAREER_OPENINGS = [
   },
   {
     title: "Audit Associate (Statutory & Tax)",
-    department: "Audit & Accounting",
+    department: "GST & Income Tax",
     qualifications: "B.Com / CA Inter, MIS & Finalization skill",
   },
   {

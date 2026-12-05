@@ -18,13 +18,13 @@ import { CORE_VERTICALS, COMPANY_INFO } from "@/lib/constants";
 import { ServicesCoverflowSlider } from "@/components/services/ServicesCoverflowSlider";
 
 export const metadata: Metadata = {
-  title: "Comprehensive Service Verticals | Tally, Audit, Law Firm, HR & Media",
+  title: "Comprehensive Service Verticals | Tally, GST & Income Tax, Law Firm, HR & Media",
   description:
-    "Detailed scope of work across Tally Prime, Audit & Accounting, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Media House by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
+    "Detailed scope of work across Tally Prime, GST & Income Tax, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Media House by Vinoda Prabhakar Info Solutions Pvt. Ltd.",
   keywords: [
     "VP Info Solutions Services",
     "Tally Prime Services Bengaluru",
-    "Audit and Accounting Services",
+    "GST and Income Tax Services",
     "Vinoda Prabhakar Law Firm",
     "HR and Staffing Services",
     "Sakkat Suddi Media House",

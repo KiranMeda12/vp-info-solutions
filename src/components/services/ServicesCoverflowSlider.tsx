@@ -78,8 +78,8 @@ export const SLIDER_SERVICES: ServiceSlideData[] = [
   {
     id: "audit-accounting",
     number: "02",
-    title: "Audit & Accounting",
-    name: "Audit & Accounting",
+    title: "GST & Income Tax",
+    name: "GST & Income Tax",
     category: "Statutory Audits & Tax Compliance",
     divisionLabel: "Chartered Financial Wing",
     tagline: "Statutory audits, direct and indirect tax filing, bank reconciliation, financial statements, and monthly MIS reporting.",

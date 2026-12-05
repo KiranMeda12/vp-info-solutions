@@ -30,7 +30,7 @@ function ContactFormInner() {
   const [selectedLocation, setSelectedLocation] = useState<"registered" | "branch1">("registered");
 
   const [formData, setFormData] = useState({
-    service: "Audit & Accounting",
+    service: "GST & Income Tax",
     fullName: "",
     companyName: "",
     phone: "",
@@ -84,7 +84,7 @@ function ContactFormInner() {
 
     // 4. Completely empty the form inputs
     setFormData({
-      service: preSelectedService || "Audit & Accounting",
+      service: preSelectedService || "GST & Income Tax",
       fullName: "",
       companyName: "",
       phone: "",

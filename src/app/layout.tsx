@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: `%s | ${COMPANY_INFO.shortName}`,
   },
   description:
-    "Vinoda Prabhakar Info Solutions Pvt. Ltd. (28+ Years Leadership, Bengaluru) — Authorized Tally Prime Partner, Audit & Accounting, GST & Income Tax Litigation, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Media House.",
+    "Vinoda Prabhakar Info Solutions Pvt. Ltd. (28+ Years Leadership, Bengaluru) — Authorized Tally Prime Partner, GST & Income Tax, GST & Income Tax Litigation, Vinoda Prabhakar Law Firm, HR & Staffing Services, and Media House.",
   keywords: [
     "Vinoda Prabhakar Info Solutions",
     "Vinoda Prabhakar Info Solutions Pvt Ltd",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     "Tally TDL Customization",
     "Tally AMC Technical Support",
     "Tally GST e-Invoicing Setup",
-    "Audit and Accounting Services Bengaluru",
+    "GST and Income Tax Services Bengaluru",
     "Statutory Audit and Tax Audit Support",
     "Internal Audit and MIS Reporting",
     "Bookkeeping and Financial Management",
