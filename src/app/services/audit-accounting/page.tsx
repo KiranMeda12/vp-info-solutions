@@ -336,7 +336,7 @@ export default function AuditAccountingPage() {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[320px] bg-gradient-to-b from-teal-500/10 via-[#0d766e]/5 to-transparent blur-3xl pointer-events-none" />
         <div className="absolute inset-0 opacity-[0.035] bg-[radial-gradient(#0d766e_1px,transparent_1px)] [background-size:22px_22px] pointer-events-none" />
 
-        <Container className="relative z-10 w-full">
+        <Container className="relative z-10 w-full max-w-[1440px]">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               GST, INCOME TAX &amp; AUDITING DIVISIONS
@@ -362,18 +362,18 @@ export default function AuditAccountingPage() {
                     </span>
                   </div>
 
-                  <h3 className="text-lg sm:text-xl font-black text-navy-950 mb-2 font-heading group-hover:text-[#0d766e] transition-colors leading-snug">
+                  <h3 className="text-base sm:text-lg lg:text-xl font-black text-navy-950 mb-2 font-heading group-hover:text-[#0d766e] transition-colors leading-snug">
                     {division.title}
                   </h3>
                   <p className="text-xs sm:text-[13px] text-slate-600 leading-relaxed mb-4">
                     {division.desc}
                   </p>
 
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 pt-3 border-t border-slate-100">
+                  <div className="space-y-2.5 pt-3 border-t border-slate-100">
                     {division.points.map((pt, idx) => (
-                      <div key={idx} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0 mt-0.5" />
-                        <span className="text-xs text-slate-700 font-medium leading-snug">
+                      <div key={idx} className="flex items-center gap-2.5">
+                        <CheckCircle2 className="w-4 h-4 text-[#0d766e] shrink-0" />
+                        <span className="text-xs sm:text-[13px] text-slate-700 font-medium leading-snug">
                           {pt}
                         </span>
                       </div>
