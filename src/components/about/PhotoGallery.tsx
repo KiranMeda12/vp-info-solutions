@@ -83,6 +83,41 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
     role: "National Television Appearance",
     alt: "H.R. Prabhakar at Doordarshan (DD) Channel studio",
   },
+  {
+    id: "zee-news-resource-person",
+    src: "/gallery/zee-news-resource-person.jpg",
+    title: "At Zee News as Resource Person",
+    role: "Zee Kannada News • Resource Person",
+    alt: "H.R. Prabhakar at Zee Kannada News as Resource Person",
+  },
+  {
+    id: "irs-officers-dd-kendra",
+    src: "/gallery/irs-officers-dd-kendra.jpg",
+    title: "With IRS Officers",
+    role: "Doordarshan Kendra, Bengaluru",
+    alt: "H.R. Prabhakar with IRS Officers at Doordarshan Kendra, Bengaluru",
+  },
+  {
+    id: "irs-officers-group",
+    src: "/gallery/irs-officers-group.jpg",
+    title: "With IRS Officers",
+    role: "Income Tax Department Event",
+    alt: "H.R. Prabhakar and Vinoda Prabhakar with IRS Officers",
+  },
+  {
+    id: "commissioner-income-tax",
+    src: "/gallery/commissioner-income-tax.jpg",
+    title: "With Commissioner of Income Tax",
+    role: "Income Tax Department",
+    alt: "Advocate Vinoda Prabhakar with the Commissioner of Income Tax",
+  },
+  {
+    id: "income-tax-dept-shoot",
+    src: "/gallery/income-tax-dept-shoot.jpg",
+    title: "Shoot Time at Income Tax Dept.",
+    role: "Media Interview • Income Tax Department",
+    alt: "Shoot time and interview at the Income Tax Department",
+  },
 ];
 
 export function PhotoGallery() {
