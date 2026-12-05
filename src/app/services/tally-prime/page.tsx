@@ -491,9 +491,6 @@ export default function TallyPrimePage() {
 
         <Container className="relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <span>Comprehensive Portfolio</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               Our 18 Tally Services
             </h2>
@@ -550,9 +547,6 @@ export default function TallyPrimePage() {
       <section className="py-16 bg-gradient-to-b from-[#f8fafc] via-[#f0f9f8]/40 to-[#f8fafc] border-b border-slate-200">
         <Container>
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
-              <span>Enterprise Customization</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               Sales, Distribution &amp; Specialized Vertical Modules
             </h2>
@@ -646,9 +640,6 @@ export default function TallyPrimePage() {
         <Container className="relative z-10">
           <div className="max-w-4xl mx-auto space-y-8">
             <div className="text-center space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
-                <span>The VP Advantage</span>
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
                 Why Choose VP Info Solutions?
               </h2>

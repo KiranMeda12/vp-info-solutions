@@ -217,10 +217,6 @@ export function ServicesCoverflowSlider() {
       <Container className="relative z-10">
         {/* Section Header matching Home and Contact Us */}
         <div className="text-center max-w-2xl mx-auto mb-8 sm:mb-12 space-y-1.5">
-          <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-teal-50 border border-teal-200/80 text-[#0d766e] text-xs font-extrabold uppercase tracking-wider shadow-sm">
-            <Sparkles className="w-3.5 h-3.5 text-[#0d766e]" />
-            <span>Interactive 3D Service Showcase</span>
-          </div>
           <h2 className="text-xl sm:text-2xl lg:text-3xl font-black text-navy-950 font-heading uppercase tracking-tight">
             OUR CORE VERTICALS
           </h2>

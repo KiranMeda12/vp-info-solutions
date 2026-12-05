@@ -338,10 +338,6 @@ export default function AuditAccountingPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Calculator className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Financial, Tax &amp; Statutory Practice</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               AUDIT, ACCOUNTING &amp; TAXATION DIVISIONS
             </h2>
@@ -414,11 +410,6 @@ export default function AuditAccountingPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Advisory Highlights (7 columns) */}
             <div className="lg:col-span-7 space-y-5">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-50 border border-teal-200/90 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-                <Calculator className="w-4 h-4 text-[#0d766e]" />
-                <span>Dedicated Financial &amp; Tax Advisory</span>
-              </div>
-
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading tracking-tight leading-tight">
                 Personalised Review &amp; <br className="hidden sm:inline" />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0d766e] via-[#0a3258] to-[#124b80]">
@@ -564,10 +555,6 @@ export default function AuditAccountingPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200/90 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Gavel className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Appellate &amp; Judicial Remedies</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               Our Tax Litigation Services
             </h2>
@@ -635,10 +622,6 @@ export default function AuditAccountingPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Search className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Structured Methodology</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               Our Litigation Approach
             </h2>
@@ -682,10 +665,6 @@ export default function AuditAccountingPage() {
           <div className="max-w-4xl mx-auto space-y-6">
             {/* Our Commitment Card */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border-2 border-teal-600/30 shadow-sm space-y-4 text-center">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
-                <span>Our Commitment</span>
-              </div>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium max-w-3xl mx-auto">
                 We are committed to protecting taxpayers&apos; interests through comprehensive legal research, strong documentation, professional advisory and effective litigation support at every stage of tax disputes.
               </p>

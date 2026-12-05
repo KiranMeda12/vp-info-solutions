@@ -279,10 +279,6 @@ export default function HRServicesPage() {
           {/* 6 HR & Recruitment Services Grid */}
           <div>
             <div className="text-center max-w-3xl mx-auto mb-10 space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-                <Briefcase className="w-3.5 h-3.5 text-[#0d766e]" />
-                <span>6 Specialized Divisions</span>
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
                 Our HR &amp; Recruitment Services
               </h2>
@@ -384,14 +380,6 @@ export default function HRServicesPage() {
 
             {/* Why Choose VP Info Solutions */}
             <div className="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-xs hover:border-[#0d766e] transition-all">
-              <div className="flex items-center gap-2 mb-3">
-                <div className="w-9 h-9 rounded-xl bg-teal-50 border border-teal-100 flex items-center justify-center">
-                  <Award className="w-4 h-4 text-[#0d766e]" />
-                </div>
-                <span className="text-xs font-black text-[#0d766e] uppercase tracking-wider">
-                  Client Advantage
-                </span>
-              </div>
               <h2 className="text-xl sm:text-2xl font-black text-navy-950 font-heading uppercase tracking-tight mb-4">
                 Why Choose VP Info Solutions?
               </h2>
@@ -418,10 +406,6 @@ export default function HRServicesPage() {
         <Container className="relative z-10 w-full space-y-6">
           {/* Our Commitment */}
           <div className="bg-white rounded-2xl p-6 sm:p-8 border-2 border-teal-600/30 shadow-sm space-y-3 text-center">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Our Commitment</span>
-            </div>
             <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium max-w-4xl mx-auto">
               We believe that people are the foundation of every successful organisation. Our mission is to connect businesses with the right talent while helping professionals discover meaningful career opportunities.
             </p>

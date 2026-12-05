@@ -99,10 +99,6 @@ export default function OurClientsPage() {
 
         <Container className="relative z-10">
           <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-1.5 sm:space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-white/95 text-[#0d766e] text-xs font-black uppercase tracking-wider border border-[#0d766e]/30 shadow-xs">
-              <Sparkles className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Verified Client Directory</span>
-            </div>
             <h2 className="text-[13px] xs:text-[15px] sm:text-xl md:text-2xl lg:text-3xl font-black font-heading uppercase tracking-tight whitespace-nowrap leading-tight">
               <span className="text-navy-950">Govt, Regulatory &amp; </span>
               <span className="text-[#0d766e]">Corporate Clients</span>

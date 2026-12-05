@@ -423,10 +423,6 @@ export default function LawFirmPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2.5">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Integrated Professional Divisions</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               OUR PROFESSIONAL SERVICE DIVISIONS
             </h2>
@@ -505,10 +501,6 @@ export default function LawFirmPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Briefcase className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Specialized Advisory Services</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               ADDITIONAL LEGAL &amp; BUSINESS SERVICES
             </h2>
@@ -579,10 +571,6 @@ export default function LawFirmPage() {
           {/* OUR COMMITMENT BANNER */}
           <div className="mt-10 p-6 sm:p-8 rounded-2xl bg-white border-2 border-teal-600/30 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-1.5 text-center md:text-left">
-              <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-teal-50 text-[#0d766e] text-xs font-black uppercase tracking-wider border border-teal-200">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#0d766e]" />
-                <span>OUR COMMITMENT</span>
-              </div>
               <p className="text-base sm:text-lg font-bold text-navy-950 font-heading leading-snug">
                 We simplify legal procedures, documentation and business compliance so that our clients can focus on their financial goals and business growth.
               </p>
@@ -608,10 +596,6 @@ export default function LawFirmPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-4xl mx-auto mb-12 space-y-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200/90 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Gavel className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Statutory Taxation &amp; Appellate Defense</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight leading-tight">
               VINODA PRABHAKAR LAW FIRM <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#0d766e] via-[#0a3258] to-[#124b80]">
@@ -696,10 +680,6 @@ export default function LawFirmPage() {
 
         <Container className="relative z-10 w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-2">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-              <Search className="w-3.5 h-3.5 text-[#0d766e]" />
-              <span>Rigorous Legal Methodology</span>
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
               OUR TAX LITIGATION PROCESS
             </h2>
@@ -746,10 +726,6 @@ export default function LawFirmPage() {
         <Container className="relative z-10 w-full">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-10 space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-                <Award className="w-3.5 h-3.5 text-[#0d766e]" />
-                <span>Client Advantage</span>
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
                 WHY CHOOSE VINODA PRABHAKAR LAW FIRM?
               </h2>

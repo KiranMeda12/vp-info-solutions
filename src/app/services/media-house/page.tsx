@@ -330,10 +330,6 @@ export default function MediaHousePage() {
           {/* 9 Content & Programmes Grid */}
           <div>
             <div className="text-center max-w-3xl mx-auto mb-10 space-y-2">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-300 text-[#0d766e] text-xs font-black uppercase tracking-wider shadow-xs">
-                <Youtube className="w-3.5 h-3.5 text-red-600" />
-                <span>9 Specialized Content Pillars</span>
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
                 OUR CONTENT &amp; PROGRAMMES
               </h2>
