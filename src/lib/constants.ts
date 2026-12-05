@@ -229,10 +229,10 @@ export const ESTEEMED_CLIENTS = [
     logo: "/clients/commercial-dept-karnataka-logo.jpg",
   },
   {
-    name: "SDLG India Pvt. Ltd.",
+    name: "SDLG Hong Kong",
     category: "Multinational Enterprise",
     type: "Multinational Corporate",
-    logo: "/clients/sdlg-logo.webp",
+    logo: "/clients/sdlg-hong-kong.png",
   },
 ];
 

@@ -327,6 +327,68 @@ export default function AboutUsPage() {
               </div>
             </div>
 
+            {/* 1.5 OUR LEADERSHIP */}
+            <div className="bg-white/95 backdrop-blur-sm border border-slate-200/90 rounded-2xl p-6 sm:p-9 shadow-sm">
+              <div className="border-l-4 border-[#0d766e] pl-4 mb-6">
+                <span className="text-[11px] font-black text-[#0d766e] uppercase tracking-wider block">
+                  Leadership &amp; Governance
+                </span>
+                <h2 className="text-xl sm:text-2xl lg:text-3xl font-black text-navy-950 font-heading uppercase tracking-tight">
+                  Our Leadership
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+                {/* H.R. Prabhakar - Founder Director */}
+                <div className="flex flex-col sm:flex-row bg-slate-50/90 border border-slate-200 rounded-2xl overflow-hidden shadow-xs hover:border-[#0d766e] hover:shadow-md transition-all group">
+                  <div className="relative w-full sm:w-52 lg:w-56 aspect-[4/5] sm:aspect-auto sm:min-h-[280px] shrink-0 overflow-hidden bg-slate-200">
+                    <Image
+                      src="/hr-prabhakar.jpg"
+                      alt="H.R. Prabhakar - Founder Director, VP Info Solutions Private Limited"
+                      fill
+                      className="object-cover object-top group-hover:scale-102 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, 240px"
+                    />
+                  </div>
+                  <div className="p-5 sm:p-6 flex flex-col justify-center space-y-2.5">
+                    <span className="inline-block w-fit px-2.5 py-0.5 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
+                      Founder Director
+                    </span>
+                    <h3 className="text-xl font-black text-navy-950 font-heading">
+                      H.R. Prabhakar
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      Guiding Vinoda Prabhakar Info Solutions Private Limited with over 28+ years of leadership across Tally ERP execution, taxation, statutory auditing, corporate governance, and multidisciplinary enterprise consulting.
+                    </p>
+                  </div>
+                </div>
+
+                {/* Vinoda Prabhakar - Advocate */}
+                <div className="flex flex-col sm:flex-row bg-slate-50/90 border border-slate-200 rounded-2xl overflow-hidden shadow-xs hover:border-[#0d766e] hover:shadow-md transition-all group">
+                  <div className="relative w-full sm:w-52 lg:w-56 aspect-[4/5] sm:aspect-auto sm:min-h-[280px] shrink-0 overflow-hidden bg-slate-200">
+                    <Image
+                      src="/vinoda-prabhakar.jpg"
+                      alt="Vinoda Prabhakar - Advocate, Vinoda Prabhakar Law Firm"
+                      fill
+                      className="object-cover object-top group-hover:scale-102 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, 240px"
+                    />
+                  </div>
+                  <div className="p-5 sm:p-6 flex flex-col justify-center space-y-2.5">
+                    <span className="inline-block w-fit px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-black uppercase tracking-wider">
+                      Advocate
+                    </span>
+                    <h3 className="text-xl font-black text-navy-950 font-heading">
+                      Vinoda Prabhakar
+                    </h3>
+                    <p className="text-sm text-slate-600 leading-relaxed">
+                      Leading Vinoda Prabhakar Law Firm with 11+ years of legal practice spanning High Court litigation, GST &amp; Income Tax Tribunals, civil &amp; commercial disputes, property documentation, and corporate legal advisory.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
             {/* 2. VISION & MISSION */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
               {/* Vision Card */}
