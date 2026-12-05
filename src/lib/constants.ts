@@ -253,9 +253,9 @@ export const CAREER_OPENINGS = [
     qualifications: "LL.B / LL.M, Drafting & Case Filing",
   },
   {
-    title: "Accounts & Payroll Executive",
-    department: "HR & Payroll Services",
-    qualifications: "B.Com / M.Com / MBA (Finance)",
+    title: "HR & Staffing Executive",
+    department: "HR & Staffing Services",
+    qualifications: "MBA (HR) / Any Degree, Recruitment & Staffing",
   },
   {
     title: "Media Content Creator / Video Editor",

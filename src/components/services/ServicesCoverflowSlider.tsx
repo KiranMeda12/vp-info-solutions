@@ -48,7 +48,7 @@ export const SLIDER_SERVICES: ServiceSlideData[] = [
     category: "Software Licensing & Cloud Hosting",
     divisionLabel: "Corporate IT & Software Wing",
     tagline: "Licensing, custom TDL modules, secure AWS/cloud hosting, GST integration, data migration, and technical AMC support.",
-    image: "/tally-services-hero.jpg",
+    image: "/tally-slider.png",
     metric1: { label: "VERSION", value: "Prime 5.x" },
     metric2: { label: "HOSTING", value: "Cloud / AMC" },
     metric3: { label: "RATING", value: "4.9 ★" },
