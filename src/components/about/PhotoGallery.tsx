@@ -48,6 +48,41 @@ const GALLERY_PHOTOS: GalleryPhoto[] = [
     role: "IRS Officer • Income Tax Department",
     alt: "H.R. Prabhakar with IRS Officer B. R. Balakrishnan at the Income Tax Department",
   },
+  {
+    id: "chief-guest",
+    src: "/gallery/chief-guest.jpg",
+    title: "Chief Guest",
+    role: "Sri H.R. Prabhakar • Public Event",
+    alt: "Sri H.R. Prabhakar seated on stage as Chief Guest",
+  },
+  {
+    id: "irs-officers-felicitation",
+    src: "/gallery/irs-officers-felicitation.jpg",
+    title: "With IRS Officers",
+    role: "Income Tax Department Felicitation",
+    alt: "H.R. Prabhakar with IRS officers on stage during felicitation",
+  },
+  {
+    id: "income-tax-outreach-speaker",
+    src: "/gallery/income-tax-outreach-speaker.jpg",
+    title: "Key Speaker — Income Tax Outreach Program",
+    role: "Dept. of Income Tax & NIMHANS",
+    alt: "H.R. Prabhakar delivering keynote address at Income Tax Department Public Awareness Programme",
+  },
+  {
+    id: "british-parliament-london",
+    src: "/gallery/british-parliament-london.jpg",
+    title: "At British Parliament, London",
+    role: "International Delegation • UK",
+    alt: "H.R. Prabhakar and Vinoda Prabhakar at the British Parliament in London",
+  },
+  {
+    id: "dd-channel",
+    src: "/gallery/dd-channel.jpg",
+    title: "Doordarshan (DD) Channel",
+    role: "National Television Appearance",
+    alt: "H.R. Prabhakar at Doordarshan (DD) Channel studio",
+  },
 ];
 
 export function PhotoGallery() {
