@@ -358,7 +358,7 @@ export default function AboutUsPage() {
                       H.R. Prabhakar
                     </h3>
                     <p className="text-sm text-slate-600 leading-relaxed">
-                      Guiding Vinoda Prabhakar Info Solutions Private Limited with over 28+ years of leadership across Tally ERP execution, taxation, statutory auditing, corporate governance, and multidisciplinary enterprise consulting.
+                      Guiding Vinoda Prabhakar Info Solutions Private Limited with over 28+ years of leadership across taxation, statutory auditing, corporate governance, and multidisciplinary enterprise consulting.
                     </p>
                   </div>
                 </div>
