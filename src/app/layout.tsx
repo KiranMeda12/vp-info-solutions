@@ -3,6 +3,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/common/WhatsAppButton";
+import { WorkshopPopup } from "@/components/common/WorkshopPopup";
 import { COMPANY_INFO, CORE_VERTICALS, SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -224,6 +225,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <WhatsAppButton />
+        <WorkshopPopup />
       </body>
     </html>
   );
