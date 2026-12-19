@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/hr-services", changeFrequency: "weekly", priority: 0.85 },
     { path: "/services/media-house", changeFrequency: "weekly", priority: 0.85 },
     { path: "/about-us", changeFrequency: "monthly", priority: 0.85 },
+    { path: "/events", changeFrequency: "weekly", priority: 0.85 },
     { path: "/our-clients", changeFrequency: "monthly", priority: 0.8 },
     { path: "/careers", changeFrequency: "weekly", priority: 0.8 },
     { path: "/contact-us", changeFrequency: "monthly", priority: 0.85 },

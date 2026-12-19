@@ -175,6 +175,7 @@ export const NAV_LINKS = [
   },
   { label: "OUR CLIENTS", href: "/our-clients" },
   { label: "ABOUT US", href: "/about-us" },
+  { label: "EVENTS", href: "/events" },
   { label: "CAREERS", href: "/careers" },
   { label: "CONTACT US", href: "/contact-us" },
 ];
@@ -269,6 +270,7 @@ export const FOOTER_QUICK_LINKS = [
   { label: "Services", href: "/services" },
   { label: "Our Clients", href: "/our-clients" },
   { label: "About Us", href: "/about-us" },
+  { label: "Events", href: "/events" },
   { label: "Careers", href: "/careers" },
   { label: "Contact Us", href: "/contact-us" },
   { label: "Privacy Policy", href: "/privacy-policy" },
