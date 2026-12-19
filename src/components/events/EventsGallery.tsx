@@ -60,6 +60,36 @@ export const EVENTS_DATA: CorporateEvent[] = [
         caption: "Startup & Tax Awareness Workshop — Official Invitation",
         alt: "TAX AWARENESS - 2026 Startup & Tax Awareness Workshop Invitation",
       },
+      {
+        id: "tax-awareness-2026-lamp-lighting",
+        src: "/events/tax-awareness-2026/lamp-lighting.jpg",
+        caption: "Inaugural Lamp Lighting Ceremony",
+        alt: "Inaugural lamp lighting ceremony at TAX AWARENESS - 2026",
+      },
+      {
+        id: "tax-awareness-2026-audience",
+        src: "/events/tax-awareness-2026/audience-tally-hall.jpg",
+        caption: "Participants & Attendees at Tally Hall, FKCCI",
+        alt: "Workshop participants seated at Tally Hall, FKCCI Bengaluru",
+      },
+      {
+        id: "tax-awareness-2026-speakers",
+        src: "/events/tax-awareness-2026/speakers-group.jpg",
+        caption: "Dignitaries & Speakers Group Photo",
+        alt: "Dignitaries and speakers at TAX AWARENESS - 2026",
+      },
+      {
+        id: "tax-awareness-2026-felicitation",
+        src: "/events/tax-awareness-2026/felicitation.jpg",
+        caption: "Felicitation & Memento Presentation",
+        alt: "Felicitation and memento presentation at TAX AWARENESS - 2026",
+      },
+      {
+        id: "tax-awareness-2026-irs-guests",
+        src: "/events/tax-awareness-2026/irs-officers-guests.jpg",
+        caption: "With IRS Officers & Distinguished Guests",
+        alt: "H.R. Prabhakar and Vinoda Prabhakar with IRS officers and guests at TAX AWARENESS - 2026",
+      },
     ],
   },
 ];
@@ -240,12 +270,12 @@ export function EventsGallery() {
                     }
                     className="text-left group bg-slate-50/90 border border-slate-200 rounded-2xl overflow-hidden shadow-xs hover:border-[#0d766e] hover:shadow-md transition-all flex flex-col cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#0d766e]"
                   >
-                    <div className="relative w-full aspect-[4/3] overflow-hidden bg-slate-900">
+                    <div className="relative w-full aspect-[4/3] overflow-hidden bg-slate-200">
                       <Image
                         src={photo.src}
                         alt={photo.alt}
                         fill
-                        className="object-contain group-hover:scale-105 transition-transform duration-500"
+                        className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-end p-3">
