@@ -13,7 +13,6 @@ import {
   Maximize2,
   ClipboardCheck,
   ExternalLink,
-  Sparkles,
 } from "lucide-react";
 
 export interface EventPhoto {
@@ -60,12 +59,6 @@ export const EVENTS_DATA: CorporateEvent[] = [
         src: "/workshop-invitation.jpg",
         caption: "Startup & Tax Awareness Workshop — Official Invitation",
         alt: "TAX AWARENESS - 2026 Startup & Tax Awareness Workshop Invitation",
-      },
-      {
-        id: "tax-awareness-2026-poster-2",
-        src: "/workshop-foreign-assets.jpg",
-        caption: "Foreign Assets Disclosure Scheme - 2026 — Official Invitation",
-        alt: "TAX AWARENESS - 2026 Foreign Assets Disclosure Scheme Invitation",
       },
     ],
   },
@@ -162,11 +155,6 @@ export function EventsGallery() {
             {/* Event Header */}
             <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-5 pb-6 border-b border-slate-200">
               <div className="space-y-3 max-w-3xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-[#0d766e] text-xs font-black uppercase tracking-wider">
-                  <Sparkles className="w-3.5 h-3.5 text-[#d4af37]" />
-                  <span>{event.badge}</span>
-                </div>
-
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black text-navy-950 font-heading uppercase tracking-tight">
                   {event.title}
                 </h2>

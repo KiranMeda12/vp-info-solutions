@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Calendar, ArrowRight } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { EventsGallery } from "@/components/events/EventsGallery";
@@ -23,9 +24,15 @@ export default function EventsPage() {
   return (
     <div className="bg-slate-50/70 min-h-screen">
       {/* Page Hero */}
-      <section className="relative bg-gradient-to-br from-[#061224] via-[#0B2239] to-[#0d4a4b] text-white py-12 sm:py-16 lg:py-20 border-b border-teal-500/20 overflow-hidden">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#2DD4BF]/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#EAB308]/10 rounded-full blur-3xl pointer-events-none" />
+      <section className="relative bg-[#061224] text-white py-14 sm:py-18 lg:py-24 border-b border-teal-500/20 overflow-hidden">
+        <Image
+          src="/events-bg.jpg"
+          alt="VP Info Solutions Events & Webinars Background"
+          fill
+          className="object-cover object-right opacity-85"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#061224]/95 via-[#0B2239]/75 to-transparent pointer-events-none" />
         <Container className="relative z-10">
           <div className="max-w-3xl space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-[#2DD4BF]/30 text-[#5EEAD4] text-xs font-black uppercase tracking-wider">
